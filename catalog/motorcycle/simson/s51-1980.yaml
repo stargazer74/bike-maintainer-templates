@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: simson-s51-1980
+type: MOTORCYCLE
+make: Simson
+model: S51
+aliases: [S 51, S51 N, S51 B1-3, S51 B1-4, S51 B2-4/1, S51 E, S51 E/3, S51 E/4, S51 C, S51 Enduro, S51 Comfort]
+years: { from: 1980, to: 1990 }
+market: EU
+sources:
+  - id: manual
+    kind: MANUFACTURER
+    title: Simson Betriebsanleitung Baureihe S51 und S70, VEB Fahrzeug- und Jagdwaffenwerk Suhl (PDF-Abschrift)
+    locator: "S. 14–15, Abschnitt 3.1 Schema der Pflege und Wartung; S. 5 Zündkerze und Luftfilter; S. 12 Schmierstoffe; S. 18 Kettendurchhang"
+    retrieved: 2026-12-01
+tasks:
+  - key: inspection
+    intervalKm: 5000
+    firstDueKm: 5000
+    sources: [manual]
+    details:
+      - { label: spark-plug, value: ZM14-260, sources: [manual] }
+      - { label: electrode-gap, value: "0,4 mm", sources: [manual] }
+  - key: drive-chain-check
+    intervalKm: 5000
+    firstDueKm: 5000
+    sources: [manual]
+    name: { de: Antriebskette spannen und Radspur prüfen, en: Adjust drive chain and check wheel alignment }
+    description:
+      de: Durchhang des unteren Kettentrums mit Fahrer auf dem Fahrzeug prüfen und über die Kettenspanner einstellen; Spur mit einer geraden Latte an beiden Rädern prüfen.
+      en: Check the slack of the lower chain run with the rider seated and adjust it with the chain tensioners; check wheel alignment with a straight edge against both wheels.
+    details:
+      - { label: chain-slack, value: "ca. 20 mm (unteres Trum, mit Fahrer)", sources: [manual] }
+  - key: drive-chain-lube
+    intervalKm: 5000
+    firstDueKm: 5000
+    sources: [manual]
+    plausibilityException: Die Kette läuft in geschlossenen Kettenschutzschläuchen; der Hersteller schreibt das Schmieren alle 5.000 km vor.
+    name: { de: Antriebskette fetten oder ölen, en: Grease or oil drive chain }
+    description:
+      de: Lichtmaschinendeckel abnehmen, die Kettenschutzschläuche innen mit Wälzlagerfett versehen oder die Kette mit Motoröl schmieren.
+      en: Remove the alternator cover and grease the inside of the chain guard tubes with bearing grease, or oil the chain with engine oil.
+    details:
+      - { label: chain-lube, value: "Wälzlagerfett (Kettenschutzschläuche) oder Motoröl (Kette)", sources: [manual] }
+  - key: battery-check
+    intervalKm: 5000
+    firstDueKm: 5000
+    sources: [manual]
+  - key: fuel-filter
+    intervalKm: 5000
+    firstDueKm: 5000
+    sources: [manual]
+    plausibilityException: Gemeint ist das Reinigen des Siebs im Kraftstoffhahn, kein Filterwechsel; Herstellervorgabe alle 5.000 km.
+    name: { de: Kraftstoffsieb im Kraftstoffhahn reinigen, en: Clean fuel strainer in the fuel tap }
+    description:
+      de: Kraftstoffhahn abbauen und das Sieb darin reinigen.
+      en: Remove the fuel tap and clean its strainer.
+  - key: gear-oil
+    intervalKm: 5000
+    firstDueKm: 8000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Getriebeöl GL 100 SAE 80, ersatzweise Motoröl SAE 30–40 oder EP 80/EP 85", quantity: "400 cm³", sources: [manual] }
+  - key: air-filter
+    intervalKm: 5000
+    firstDueKm: 8000
+    sources: [manual]
+    name: { de: Nassluftfilter reinigen und ölen, en: Clean and oil wet air filter }
+    description:
+      de: Filterpatrone unter dem rechten Seitendeckel ausbauen, in Waschbenzin auswaschen, mit frischem Motoröl tränken und gut abtropfen lassen.
+      en: Remove the filter cartridge under the right side cover, wash it in white spirit, soak it in fresh engine oil and let it drain well.
+    details:
+      - { label: filter, value: FLP 62/1, sources: [manual] }
+  - key: steering-head-bearing
+    intervalKm: 5000
+    firstDueKm: 8000
+    sources: [manual]
+notes:
+  de: "Zweitakter mit Gemischschmierung: Kraftstoff-Öl-Gemisch 1:50, auf den ersten 500 km 1:33; einen Motorölwechsel gibt es nicht. Das Wartungsschema nennt Termine bei 5.000, 8.000, 11.000 und 15.000 km und danach alle 5.000 km den Umfang von 15.000 km. Aufgaben, die nur bei 8.000 und 15.000 km stehen (Getriebeöl, Luftfilter, Lenkungslager), beginnen deshalb bei 8.000 km. Die Durchsichten davor stehen im Garantieheft. Zur Inspektion gehören: Zündanlage und Vergaser prüfen und einstellen, Unterbrecher-Schmierfilz prüfen (nicht bei Elektronikzündung), Elektrik und Bedienelemente prüfen, freien Radlauf prüfen, Rad- und Lenkungslager, Bremsmechanik und Tachoantrieb abschmieren, Auspuff reinigen (nicht bei 8.000 km). Bei 8.000 und 15.000 km und danach alle 5.000 km außerdem: Schrauben an Motor und Fahrgestell nachziehen, Radlagerspiel und Getriebeölstand prüfen, Bowdenzüge, Tachowelle und Drehgriff schmieren. Hand- und Fußbremshebel sowie Kupplungshebel: 10–20 mm Spiel am Hebelende. Reifendruck vor jeder Fahrt prüfen: vorn 1,25 bar, hinten 1,8 bar solo bzw. 2,5 bar mit Sozius. Gabelöl: 34 cm³ HLP 46 je Holm (ohne Wechselintervall). Säurestand der Batterie im Sommer alle zwei Wochen, im Winter monatlich prüfen. Enduro bei häufigem Geländeeinsatz öfter: Kettenspannung, Speichen und Lenkungslager prüfen."
+  en: "Two-stroke engine with mixture lubrication: fuel-oil mixture 1:50, 1:33 for the first 500 km; there is no engine oil change. The maintenance schedule lists services at 5,000, 8,000, 11,000 and 15,000 km and then the 15,000 km scope every 5,000 km. Tasks listed only at 8,000 and 15,000 km (gear oil, air filter, steering head bearing) therefore start at 8,000 km. The earlier checks are in the warranty booklet. The inspection covers: check and adjust ignition and carburettor, check the contact breaker lubricating felt (not with electronic ignition), check electrics and controls, check that the wheels turn freely, lubricate wheel and steering bearings, brake mechanism and speedometer drive, clean the exhaust (not at 8,000 km). At 8,000 and 15,000 km and then every 5,000 km also: retighten fasteners on engine and frame, check wheel bearing play and gear oil level, lubricate cables, speedometer cable and throttle grip. Hand and foot brake levers and clutch lever: 10–20 mm play at the lever end. Check tyre pressure before every ride: front 1.25 bar, rear 1.8 bar solo or 2.5 bar with a passenger. Fork oil: 34 cm³ HLP 46 per leg (no change interval given). Check the battery acid level every two weeks in summer and monthly in winter. Enduro with frequent off-road use more often: check chain tension, spokes and steering head bearing."
