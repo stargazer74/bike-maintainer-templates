@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: simson-sr50-1986
+type: SCOOTER
+make: Simson
+model: SR50
+aliases: [SR 50, SR50/1, SR 50/1, SR50 B, SR50 C, SR50 CE, SR50/1 B, SR50/1 C, SR50/1 CE]
+years: { from: 1986, to: 1990 }
+market: EU
+sources:
+  - id: repair-manual
+    kind: MANUFACTURER
+    title: Simson Reparaturanleitung S 51/1, S 70/1, SR 50/1, SR 80/1, VEB Fahrzeug- und Jagdwaffenwerk Suhl (PDF-Scan)
+    locator: "S. 33–34, Kapitel 4 Wartungsintervalle (Seitenzahlen des Hefts); S. 10 Luftfilter; S. 12 Zündkerze; S. 14 Getriebeöl; S. 93 Kettendurchhang"
+    retrieved: 2026-12-01
+tasks:
+  - key: inspection
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [repair-manual]
+    details:
+      - { label: spark-plug, value: ZM14-260, sources: [repair-manual] }
+      - { label: electrode-gap, value: "0,4 mm", sources: [repair-manual] }
+  - key: drive-chain-check
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [repair-manual]
+    name: { de: Antriebskette spannen und Radspur prüfen, en: Adjust drive chain and check wheel alignment }
+    description:
+      de: Durchhang des unteren Kettentrums mit Fahrer auf dem Fahrzeug prüfen und einstellen; Spur der Räder prüfen.
+      en: Check and adjust the slack of the lower chain run with the rider seated; check wheel alignment.
+    details:
+      - { label: chain-slack, value: "ca. 20 mm (unteres Trum, mit Fahrer)", sources: [repair-manual] }
+  - key: drive-chain-lube
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [repair-manual]
+    name: { de: Antriebskette fetten oder ölen, en: Grease or oil drive chain }
+    description:
+      de: Die Kette läuft in geschlossenen Kettenschutzschläuchen; diese innen fetten oder die Kette ölen.
+      en: The chain runs in enclosed chain guard tubes; grease the inside of the tubes or oil the chain.
+  - key: battery-check
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [repair-manual]
+  - key: fuel-filter
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [repair-manual]
+    name: { de: Kraftstoffsieb im Kraftstoffhahn reinigen, en: Clean fuel strainer in the fuel tap }
+    description:
+      de: Kraftstoffhahn abbauen und das Sieb darin reinigen.
+      en: Remove the fuel tap and clean its strainer.
+  - key: air-filter
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [repair-manual]
+    name: { de: Nassluftfilter reinigen und ölen, en: Clean and oil wet air filter }
+    description:
+      de: Filtereinsatz ausbauen, in Waschbenzin auswaschen, mit frischem Motoröl tränken und gut abtropfen lassen.
+      en: Remove the filter element, wash it in white spirit, soak it in fresh engine oil and let it drain well.
+    details:
+      - { label: filter, value: FLP 62/1, sources: [repair-manual] }
+  - key: steering-head-bearing
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [repair-manual]
+  - key: gear-oil
+    intervalKm: 5000
+    firstDueKm: 8000
+    sources: [repair-manual]
+    details:
+      - { label: oil, value: "Getriebeöl GL 100 SAE 80, ersatzweise Motoröl SAE 30–40", quantity: "400 cm³", sources: [repair-manual] }
+notes:
+  de: "Zweitakter mit Gemischschmierung: Kraftstoff-Öl-Gemisch 1:50, auf den ersten 500 km 1:33; einen Motorölwechsel gibt es nicht. Die Wartungstabelle nennt Termine bei 3.000, 5.000, 8.000, 11.000 und 15.000 km und danach alle 5.000 km den Umfang von 15.000 km. Die Vorlage bildet diesen 5.000er-Rhythmus ab, beginnend mit dem ersten Termin der Aufgabe. Steht das Fahrzeug noch unter 15.000 km (neu oder Motor revidiert), gelten zusätzlich die übrigen Termine der Tabelle; Luftfilter und Lenkungslager sind nach 3.000 km erst wieder bei 8.000 und 15.000 km dran, Getriebeöl nach 8.000 km erst wieder bei 15.000 km. Zur Inspektion gehören: Zündanlage und Vergaser prüfen und einstellen, Unterbrecher-Schmierfilz prüfen (nicht bei Elektronikzündung), Elektrik und Bedienelemente prüfen, freien Radlauf prüfen, ab 5.000 km Rad- und Lenkungslager, Bremsmechanik und Tachoantrieb abschmieren, Auspuff reinigen (bei 5.000, 11.000 und 15.000 km). Bei 3.000, 8.000 und 15.000 km und danach alle 5.000 km außerdem: Schrauben an Motor und Fahrgestell nachziehen, Radlagerspiel und Getriebeölstand prüfen, Bowdenzüge, Tachowelle und Drehgriff schmieren. Mit Elektrostarter (CE): Kohlebürsten des Anlassers bei 11.000 km prüfen. Reifendruck vor jeder Fahrt prüfen: vorn 1,25 bar, hinten 2,0 bar solo bzw. 2,5 bar mit Sozius. Gabelöl: 34 cm³ Hydrauliköl (46 mm²/s bei 40 °C) je Holm (ohne Wechselintervall). Unterbrecher-Schmierfilz ab 5.000 km alle 3.000 km mit Spezialöl nachschmieren."
+  en: "Two-stroke engine with mixture lubrication: fuel-oil mixture 1:50, 1:33 for the first 500 km; there is no engine oil change. The maintenance table lists services at 3,000, 5,000, 8,000, 11,000 and 15,000 km and then the 15,000 km scope every 5,000 km. The template covers this 5,000 km rhythm, starting with each task's first service. If the vehicle is still below 15,000 km (new or engine rebuilt), the other services of the table apply as well; after 3,000 km the air filter and steering head bearing are next due at 8,000 and 15,000 km, the gear oil after 8,000 km next at 15,000 km. The inspection covers: check and adjust ignition and carburettor, check the contact breaker lubricating felt (not with electronic ignition), check electrics and controls, check that the wheels turn freely, from 5,000 km lubricate wheel and steering bearings, brake mechanism and speedometer drive, clean the exhaust (at 5,000, 11,000 and 15,000 km). At 3,000, 8,000 and 15,000 km and then every 5,000 km also: retighten fasteners on engine and frame, check wheel bearing play and gear oil level, lubricate cables, speedometer cable and throttle grip. With electric starter (CE): check the starter motor brushes at 11,000 km. Check tyre pressure before every ride: front 1.25 bar, rear 2.0 bar solo or 2.5 bar with a passenger. Fork oil: 34 cm³ hydraulic oil (46 mm²/s at 40 °C) per leg (no change interval given). From 5,000 km lubricate the contact breaker felt with special oil every 3,000 km."
