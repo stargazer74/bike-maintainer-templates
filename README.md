@@ -100,11 +100,21 @@ Ein **wöchentlicher Linkcheck** (`.github/workflows/link-check.yml`) ruft alle 
 
 ## Neue Vorlagen (Stapel)
 
-**Reihenfolge:** zuerst ältere Modelle (Baujahr bis 2018), ausgewählt nach dem Bestand in Deutschland
-(KBA-Bestandsstatistik nach Marke und Modell) – an ihnen wird am ehesten selbst geschraubt. Neuere Modelle folgen
-später. Weil Selbstschrauber vor allem die Werte zur Arbeit brauchen, werden die **Details** mit erfasst, soweit die
-Quelle sie nennt: Ölsorte und -menge, Ventilspiel Ein-/Auslass, Zündkerze und Elektrodenabstand, Kettendurchhang,
-Kühl- und Bremsflüssigkeit.
+**Schwerpunkt:** Klassiker und ältere Motorräder, die ihre Besitzer selbst warten – grob die Vergaser-Ära bis etwa
+Mitte der 2000er (Orientierung, keine feste Baujahr-Grenze). An modernen Modellen mit Einspritzung und viel Elektronik
+schraubt kaum jemand selbst; sie folgen später und mit niedriger Priorität. Innerhalb des Schwerpunkts richtet sich die
+Reihenfolge nach dem Bestand in Deutschland (KBA-Bestandsstatistik nach Marke und Modell).
+
+Weil Selbstschrauber vor allem die Werte zur Arbeit brauchen, werden die **Details** mit erfasst, soweit die Quelle sie
+nennt: Ölsorte und -menge, Ventilspiel Ein-/Auslass, Zündkerze und Elektrodenabstand, Kettendurchhang, Kühl- und
+Bremsflüssigkeit; bei Klassikern außerdem Unterbrecherabstand, Zündzeitpunkt und Mischungsverhältnis (Zweitakter),
+sobald `tasks.yaml` sie kennt.
+
+**Quellenlage bei Klassikern:** Hersteller-PDFs gibt es für alte Modelle selten. Zulässig sind eingescannte
+Betriebsanleitungen und Reparaturhandbücher des Herstellers (`MANUFACTURER`), Werkstatthandbücher wie Bucheli, Haynes
+oder Clymer (`PRESS`, nur Werte mit Seitenangabe, nie Text) und Händlerseiten (`DEALER`). Werte werden nie erfunden:
+Ohne erreichbare Quelle bleibt das Modell ohne Vorlage. Fotos von Wartungstabellen aus Nutzerhand sind willkommen,
+als Quelle aber nur mit Angabe, woher sie stammen, und ohne Kennzeichen oder andere Fahrzeug- und Personendaten.
 
 Gearbeitet wird in **Stapeln**: ein Hersteller mit einem Fahrzeugtyp, ein PR je Stapel. Die PR-Beschreibung enthält
 
