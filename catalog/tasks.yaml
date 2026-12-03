@@ -221,6 +221,14 @@ tasks:
     plausible:
       MOTORCYCLE: { intervalKm: [6000, 60000], intervalMonths: [12, 72] }
 
+  carburettor-sync:
+    name: { de: Vergaser synchronisieren, en: Synchronise carburettors }
+    description:
+      de: Vergaser mehrzylindriger Motoren aufeinander abstimmen (Gasschieber, Seilzüge, Leerlauf); gilt nur für Vergaser, für Einspritzung siehe Drosselklappen.
+      en: Balance the carburettors of a multi-cylinder engine (throttle slides, cables, idle); carburettors only, for fuel injection see throttle bodies.
+    plausible:
+      MOTORCYCLE: { intervalKm: [5000, 40000], intervalMonths: [12, 48] }
+
   fuel-filter:
     name: { de: Kraftstofffilter wechseln, en: Replace fuel filter }
     description:
@@ -246,6 +254,42 @@ tasks:
     plausible:
       MOTORCYCLE: { intervalKm: [2000, 20000], intervalMonths: [6, 24] }
       SCOOTER: { intervalKm: [2000, 20000], intervalMonths: [6, 24] }
+
+  contact-breaker:
+    name: { de: Unterbrecher und Zündzeitpunkt prüfen, en: Check contact breaker and ignition timing }
+    description:
+      de: Unterbrecherkontakte auf Abbrand prüfen, Abstand und Zündzeitpunkt einstellen, Schmierfilz der Nocke pflegen; nur bei Unterbrecherzündung.
+      en: Check the contact breaker points for burning, set the gap and ignition timing, look after the cam lubricating felt; contact-breaker ignition only.
+    plausible:
+      MOTORCYCLE: { intervalKm: [2000, 20000], intervalMonths: [6, 36] }
+      SCOOTER: { intervalKm: [2000, 20000], intervalMonths: [6, 36] }
+
+  oil-strainer:
+    name: { de: Ölsieb reinigen, en: Clean oil strainer }
+    description:
+      de: Ölsieb im Motor beim Ölwechsel ausbauen, reinigen und wieder einsetzen.
+      en: Remove the engine oil strainer during an oil change, clean it and refit it.
+    plausible:
+      MOTORCYCLE: { intervalKm: [1000, 30000], intervalMonths: [6, 48] }
+      SCOOTER: { intervalKm: [1000, 30000], intervalMonths: [6, 48] }
+
+  wheel-bearing-regrease:
+    name: { de: Radlager und Naben abschmieren, en: Regrease wheel bearings and hubs }
+    description:
+      de: Radlager und Radnaben mit frischem Wälzlagerfett versorgen, Lagerspiel dabei prüfen.
+      en: Supply the wheel bearings and hubs with fresh bearing grease and check the bearing play.
+    plausible:
+      MOTORCYCLE: { intervalKm: [3000, 40000], intervalMonths: [12, 60] }
+      SCOOTER: { intervalKm: [3000, 30000], intervalMonths: [12, 60] }
+
+  gear-oil-level:
+    name: { de: Getriebeölstand prüfen, en: Check gear oil level }
+    description:
+      de: Ölstand im Getriebe kontrollieren und bei Bedarf nachfüllen.
+      en: Check the oil level in the gearbox and top it up if necessary.
+    plausible:
+      MOTORCYCLE: { intervalKm: [1000, 20000], intervalMonths: [3, 24] }
+      SCOOTER: { intervalKm: [1000, 20000], intervalMonths: [3, 24] }
 
   battery-check:
     name: { de: Batterie prüfen, en: Check battery }
@@ -284,3 +328,6 @@ details:
   chain-slack: { de: Kettendurchhang, en: Chain slack }
   chain-lube: { de: Kettenschmiermittel, en: Chain lubricant }
   part: { de: Teil, en: Part }
+  breaker-gap: { de: Unterbrecherabstand, en: Contact breaker gap }
+  ignition-timing: { de: Zündzeitpunkt, en: Ignition timing }
+  mixture-ratio: { de: Mischungsverhältnis (Zweitakt), en: Mixture ratio (two-stroke) }
