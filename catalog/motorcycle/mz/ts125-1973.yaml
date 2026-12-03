@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: mz-ts125-1973
+type: MOTORCYCLE
+make: MZ
+model: TS 125
+aliases: [TS125, MZ TS125, TS 125/1, TS 125 de Luxe]
+years: { from: 1973, to: 1985 }
+market: EU
+sources:
+  - id: repair-manual
+    kind: MANUFACTURER
+    title: VEB Motorradwerk Zschopau, Repair Manual for the MZ motor-cycles TS 125 and TS 150, 4th Edition (Redaktionsschluss Juni 1983, Englisch)
+    url: https://www.manualslib.com/manual/1879018/Mz-Ts-125.html
+    locator: "S. 8 Technische Daten (Zündkerze, Elektrodenabstand, Unterbrecher, Zündzeitpunkt); S. 10 und 12 Betriebsstoffe; S. 39 Zündkerze; S. 45 Luftfilter; S. 58 Bremsnocken; S. 60 Antriebskette"
+    retrieved: 2026-12-03
+tasks:
+  - key: drive-chain-lube
+    intervalKm: 2000
+    sources: [repair-manual]
+    details:
+      - { label: chain-lube, value: "Getriebeöl GL 60 oder Wälzlagerfett", sources: [repair-manual] }
+  - key: spark-plugs
+    intervalKm: 10000
+    sources: [repair-manual]
+    details:
+      - { label: spark-plug, value: "M 14/260", sources: [repair-manual] }
+      - { label: electrode-gap, value: "0,6 mm", sources: [repair-manual] }
+  - key: air-filter
+    intervalKm: 30000
+    sources: [repair-manual]
+    name: { de: Papier-Luftfilter reinigen oder ersetzen, en: Clean or replace paper air filter }
+    description:
+      de: Trockenen Papier-Luftfilter durch Ausklopfen reinigen; ist er nass, beschädigt oder zu alt, ersetzen.
+      en: Clean the dry paper air filter by tapping it out; replace it if it is wet, damaged or too old.
+  - key: brake-cam-lube
+    intervalKm: 10000
+    intervalMonths: 12
+    sources: [repair-manual]
+notes:
+  de: "Zweitakter mit Gemischschmierung: Kraftstoff-Öl-Gemisch 1:33 (0,3 l Öl auf 10 l Kraftstoff), auch beim Einfahren; einen Motorölwechsel gibt es nicht. Das Reparaturhandbuch enthält keinen vollständigen Wartungsplan, nur einzelne Intervalle; die Vorlage übernimmt nur diese. Die Zündkerze hält laut Handbuch etwa 10.000 bis 15.000 km, die Vorlage nimmt den unteren Wert. Den Elektrodenabstand von Zeit zu Zeit prüfen. Der Luftfilter gilt nach über 15.000 km als mögliche Ursache für schlechten Lauf. Getriebe und Primärantrieb: 450 cm³ Getriebeöl GL 60 (ohne Wechselintervall im Handbuch). Unterbrecherabstand 0,3–0,4 mm, Zündzeitpunkt 3,0 mm vor OT (fest eingestellt). Trommelbremsen mit Bremsnocken. Die Baujahre umfassen die ganze Bauzeit der TS 125; das Handbuch nennt keine Baujahre."
+  en: "Two-stroke engine with mixture lubrication: fuel-oil mixture 1:33 (0.3 l oil per 10 l fuel), also during running-in; there is no engine oil change. The repair manual has no complete maintenance schedule, only single intervals; the template only takes these. According to the manual a spark plug lasts about 10,000 to 15,000 km; the template uses the lower value. Check the electrode gap from time to time. The air filter is named as a possible cause of poor running after more than 15,000 km. Gearbox and primary drive: 450 cm³ GL 60 gear oil (no change interval in the manual). Contact breaker gap 0.3–0.4 mm, ignition timing 3.0 mm before TDC (fixed). Drum brakes with brake cams. The model years cover the whole production period of the TS 125; the manual gives no model years."

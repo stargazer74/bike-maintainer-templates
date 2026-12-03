@@ -238,6 +238,15 @@ tasks:
     plausible:
       CAR: { intervalKm: [10000, 60000], intervalMonths: [12, 36] }
 
+  brake-cam-lube:
+    name: { de: Bremsnocken schmieren, en: Lubricate brake cams }
+    description:
+      de: Bremsnocken und Lagerbolzen der Bremsbacken einer Trommelbremse reinigen und mit hochschmelzendem Fett schmieren.
+      en: Clean the brake cams and brake shoe pivot pins of a drum brake and lubricate them with high-melting-point grease.
+    plausible:
+      MOTORCYCLE: { intervalKm: [2000, 20000], intervalMonths: [6, 24] }
+      SCOOTER: { intervalKm: [2000, 20000], intervalMonths: [6, 24] }
+
   battery-check:
     name: { de: Batterie prüfen, en: Check battery }
     description:
