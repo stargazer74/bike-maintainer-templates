@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: simson-awo-425-t-1950
+type: MOTORCYCLE
+make: Simson
+model: AWO 425 T
+aliases: [AWO 425, AWO 425 Touren, AWO Touren, AWO425T, AWO 425T, Simson 425 T, Simson Touren]
+years: { from: 1950, to: 1961 }
+market: EU
+sources:
+  - id: manual
+    kind: MANUFACTURER
+    title: VEB Fahrzeug- und Gerätewerk Simson Suhl, Betriebsanleitung Simson AWO 425 T
+    url: https://www.manualslib.de/manual/337050/Simson-Awo-425-T.html
+    locator: "S. 7 Füllmengen; S. 15 Ölwechsel Motor; S. 19 Luftfilter; S. 41–43 Abschnitte 4.5–4.8 Wartung und Pflege; S. 44 Abschnitt 4.10 Schmierplan (Ölwechsel Getriebe, Hinterradantrieb, Vordergabel)"
+    retrieved: 2026-12-03
+tasks:
+  - key: engine-oil
+    intervalKm: 2000
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Markenöl, im Sommer 12–15 °E, im Winter 8–10 °E bei 50 °C (S. 15 und 44; S. 7 nennt 10–12 bzw. 6–8 °E)", quantity: "ca. 1,5 l", sources: [manual] }
+  - key: gear-oil
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Markenöl 6–8 °E bei 50 °C", quantity: "1,1 l", sources: [manual] }
+  - key: final-drive-oil
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Motorenöl 6–8 °E bei 50 °C, kein dickes Getriebeöl", quantity: "0,12 l", sources: [manual] }
+  - key: fork-oil
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Stoßdämpferöl, harz- und säurefrei", quantity: "0,08 l je Federbein", sources: [manual] }
+  - key: air-filter
+    intervalKm: 2000
+    sources: [manual]
+    plausibilityException: Gemeint ist das Auswaschen und Neueinölen des Nassluftfilters, kein Wechsel; Herstellervorgabe etwa alle 2.000 km.
+    name: { de: Luftfilter auswaschen und ölen, en: Wash and oil air filter }
+    description:
+      de: Luftfilter in Benzin auswaschen, trocknen lassen, in sauberes Motoröl tauchen und abtropfen lassen.
+      en: Wash the air filter in petrol, let it dry, dip it in clean engine oil and let it drain.
+notes:
+  de: "Motoröl beim neuen Motor zusätzlich mindestens alle 250 km bis 1.000 km wechseln, danach alle 2.000 km; die Wartungslisten nennen den Ölwechsel außerdem bei den Durchsichten nach je 1.000, 3.000, 5.000 und 10.000 km, bei 5.000 und 10.000 km mit Reinigen des Ölsiebs. Getriebe und Hinterradantrieb beim Ölwechsel mit Waschöl durchspülen. Ventilspiel bei kaltem Motor nachstellen (Durchsichten nach 1.000 und 3.000 km): Einlass 0,1 mm, Auslass laut Wartungsplan S. 43 0,15 mm (S. 4 nennt 0,1 mm; der Auslass soll etwas mehr Spiel haben als der Einlass). Zündkerze Isolator MC 10-14/225, bei 5.000 und 10.000 km reinigen und Elektrodenabstand prüfen. Die Wartungs- und Schmierplantabellen auf S. 43–44 sind in der Online-Fassung nicht sicher lesbar; die Vorlage übernimmt nur Intervalle aus dem Fließtext. Die Baujahre umfassen die Bauzeit der AWO 425 T; die Betriebsanleitung nennt keine Baujahre. Für die AWO 425 S (Sport) gilt diese Vorlage nicht."
+  en: "On a new engine also change the engine oil at least every 250 km up to 1,000 km, then every 2,000 km; the service lists also name the oil change at the services after every 1,000, 3,000, 5,000 and 10,000 km, at 5,000 and 10,000 km together with cleaning the oil strainer. Flush gearbox and final drive with flushing oil when changing their oil. Adjust the valve clearance with the engine cold (services after 1,000 and 3,000 km): intake 0.1 mm, exhaust 0.15 mm according to the schedule on p. 43 (p. 4 gives 0.1 mm; the exhaust should have slightly more clearance than the intake). Spark plug Isolator MC 10-14/225, clean it and check the electrode gap at 5,000 and 10,000 km. The schedule and lubrication tables on pp. 43–44 are not reliably readable in the online version; the template only takes intervals from the running text. The model years cover the production period of the AWO 425 T; the owner's manual gives no model years. This template does not apply to the AWO 425 S (Sport)."
