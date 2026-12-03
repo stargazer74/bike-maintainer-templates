@@ -1,0 +1,93 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: mz-etz251-1989
+type: MOTORCYCLE
+make: MZ
+model: ETZ 251
+aliases: [ETZ251, MZ ETZ251, ETZ 251 Luxus]
+years: { from: 1989, to: 1991 }
+market: EU
+sources:
+  - id: manual
+    kind: MANUFACTURER
+    title: Motorradwerk Zschopau GmbH, Bedienungsanleitung für MZ-Motorräder ETZ 125, ETZ 150, ETZ 251 und ETZ 301 (Abschrift von miraculis.de als PDF)
+    url: https://mzriders.files.wordpress.com/2017/04/mz_etz_125_150_251_301_1990_manual.pdf
+    locator: "Abschnitt 4.2 Wartungsplan (PDF S. 28–30); 1.4 Elektrische Anlage (PDF S. 6); 2 Betriebsstoffe (PDF S. 9); 4.8 Antriebskette (PDF S. 56)"
+    retrieved: 2026-12-03
+  - id: repair-manual
+    kind: MANUFACTURER
+    title: Motorradwerk Zschopau GmbH, Reparaturhandbuch für die MZ-Motorräder ETZ 125, ETZ 150 und ETZ 251 (Redaktionsschluss 1. 7. 1989)
+    url: https://archive.org/download/MZETZServiceManuals/MZ__Reparaturhandbuch.pdf
+    locator: "S. 11 Elektrische Anlage; S. 14 Füllmengen; S. 17–18 Betriebsstoffe; S. 27 Gabel und Kraftstoffhahn; S. 29 Bremsbackenlagerung; S. 32 Bremsflüssigkeit; S. 34 Antriebskette"
+    retrieved: 2026-12-03
+tasks:
+  - key: gear-oil
+    intervalKm: 20000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Motoröl SAE 30–40 oder Getriebeöl SAE 80 (DDR: GL 100)", quantity: "900 cm³", sources: [repair-manual] }
+  - key: gear-oil-level
+    intervalKm: 2500
+    sources: [manual]
+  - key: spark-plugs
+    intervalKm: 10000
+    sources: [manual]
+    details:
+      - { label: spark-plug, value: "Isolator ZM 14-260", sources: [manual, repair-manual] }
+      - { label: electrode-gap, value: "0,6 mm", sources: [manual, repair-manual] }
+  - key: contact-breaker
+    intervalKm: 5000
+    firstDueKm: 500
+    sources: [manual]
+    details:
+      - { label: breaker-gap, value: "0,3–0,4 mm (0,3 +0,1 mm)", sources: [manual, repair-manual] }
+      - { label: ignition-timing, value: "2,5–3,0 mm vor OT (2,5 +0,5 mm, fest eingestellt)", sources: [manual, repair-manual] }
+  - key: battery-check
+    intervalKm: 2500
+    sources: [manual]
+  - key: brake-fluid
+    intervalMonths: 24
+    sources: [manual, repair-manual]
+    description:
+      de: Bremsflüssigkeit der hydraulischen Scheibenbremse vorn erneuern; entfällt bei Trommelbremse vorn.
+      en: Renew the brake fluid of the hydraulic front disc brake; not applicable with a front drum brake.
+    details:
+      - { label: fluid, value: "SAE J 1703 bzw. SAE 70 R 3 (DDR: Karipol grün)", sources: [manual, repair-manual] }
+  - key: brake-pads-check
+    intervalKm: 5000
+    sources: [manual]
+  - key: brake-cam-lube
+    intervalKm: 10000
+    intervalMonths: 12
+    sources: [manual, repair-manual]
+    details:
+      - { label: part, value: "Bremsbacken vorn und hinten, Bremsschlüssel vorn; Wälzlagerfett", sources: [manual] }
+  - key: fuel-filter
+    intervalKm: 5000
+    intervalMonths: 12
+    firstDueKm: 500
+    sources: [manual, repair-manual]
+    plausibilityException: Gemeint ist das Reinigen des Siebs im Kraftstoffhahn, kein Filterwechsel; Herstellervorgabe alle 5.000 km oder einmal im Jahr.
+    name: { de: Kraftstoffsieb im Kraftstoffhahn reinigen, en: Clean fuel strainer in the fuel tap }
+    description:
+      de: Kraftstoffhahn abbauen und das Sieb darin reinigen.
+      en: Remove the fuel tap and clean its strainer.
+  - key: air-filter
+    intervalKm: 10000
+    sources: [manual]
+  - key: drive-chain-check
+    intervalKm: 5000
+    sources: [manual]
+    details:
+      - { label: chain-slack, value: "oberer Kettenschutzschlauch samt Kette mit zwei Fingern ohne Gewalt bis auf das Querrohr der Schwinge drückbar (aufgebockt, Hinterrad ausgefedert)", sources: [manual, repair-manual] }
+  - key: drive-chain-lube
+    intervalKm: 5000
+    sources: [manual, repair-manual]
+    plausibilityException: Die Kette läuft in geschlossenen Kettenschutzschläuchen und wird gefettet; der Hersteller schreibt das Schmieren alle 5.000 km vor.
+    details:
+      - { label: chain-lube, value: Wälzlagerfett, sources: [manual] }
+  - key: wheel-bearing-regrease
+    intervalKm: 20000
+    sources: [manual]
+notes:
+  de: "Zweitakter mit Gemischschmierung 50:1 (mit Castrol Biolube 100:1), laut Reparaturhandbuch auch beim Einfahren; einen Motorölwechsel gibt es nicht. Bei der Ausführung mit Öldosierpumpe die Pumpe alle 5.000 km prüfen. Die Bedienungsanleitung liegt nur als Abschrift vor (miraculis.de). Erste Durchsicht nach 500 km. Im Wartungsplan der Abschrift steht beim Getriebeölwechsel außer 20.000 km ein Kreuz in der Spalte „alle 2.500 km“; das ist am Original nicht prüfbar und wurde nicht übernommen. Unterbrecher und Schmierfilz entfallen bei elektronischer Zündung (wartungsfrei). Außerdem laut Wartungsplan: Vergaser reinigen und Einstellung prüfen nach 500 km und alle 5.000 km, Auspuffbefestigung am Zylinder nach 500 km nachziehen, Schraubverbindungen nach 500 km und alle 10.000 km prüfen, Luftfilter alle 5.000 km ausklopfen, Zündkerze alle 5.000 km reinigen und einstellen, Schmierfilz des Unterbrechernockens alle 5.000 km mit drei Tropfen Hypoidöl tränken, Säurestand der Batterie alle vier Wochen prüfen, Bremsschlüssel hinten sowie Handhebel und Gasdrehgriff alle 5.000 km schmieren, Seilzüge und Tachowelle alle 10.000 km ölen, Schwingenlagerung und Federung alle 10.000 km prüfen. Bremsflüssigkeit und Bremsbeläge nur bei der Ausführung mit Scheibenbremse vorn. Gabel: 230 cm³ je Holm (Reparaturhandbuch S. 14 und 27, ohne Wechselintervall). Die Lenkungslager sind laut Reparaturhandbuch wartungsfrei. Baujahre: Das Reparaturhandbuch (1989) und die Bedienungsanleitung der Motorradwerk Zschopau GmbH gelten ab Fahrgestell-Nr. 2500001; das Haynes-Handbuch „MZ ETZ Models Owners Workshop Manual“, S. 1, nennt die ETZ 251 Luxus ab Juli 1989. Spätere MuZ-Ausführungen (Econo, Saxon Tour und Fun ab 1992) sind nicht erfasst."
+  en: "Two-stroke engine with mixture lubrication 50:1 (100:1 with Castrol Biolube), according to the repair manual also during running-in; there is no engine oil change. With the oil metering pump version, check the pump every 5,000 km. The owner's manual is only available as a transcription (miraculis.de). First check after 500 km. In the transcribed schedule the gear oil change has a cross in the 'every 2,500 km' column besides 20,000 km; this cannot be checked against the original and was not taken over. Contact breaker and cam felt do not apply with electronic ignition (maintenance-free). Also in the maintenance schedule: clean the carburettor and check its setting after 500 km and every 5,000 km, retighten the exhaust at the cylinder after 500 km, check screw connections after 500 km and every 10,000 km, tap out the air filter every 5,000 km, clean and set the spark plug every 5,000 km, soak the contact-breaker cam felt with three drops of hypoid oil every 5,000 km, check the battery electrolyte every four weeks, grease the rear brake cam and lubricate hand levers and twist grip every 5,000 km, oil cables and speedometer shaft every 10,000 km, check swing-arm bearings and suspension every 10,000 km. Brake fluid and brake pads only for the version with front disc brake. Fork: 230 cm³ per leg (repair manual p. 14 and 27, no change interval). According to the repair manual the steering head bearings are maintenance-free. Model years: the repair manual (1989) and the owner's manual of Motorradwerk Zschopau GmbH apply from frame no. 2500001; the Haynes manual 'MZ ETZ Models Owners Workshop Manual', p. 1, gives the ETZ 251 Luxus from July 1989. Later MuZ versions (Econo, Saxon Tour and Fun from 1992) are not covered."
