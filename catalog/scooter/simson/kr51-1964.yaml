@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: simson-kr51-1964
+type: SCOOTER
+make: Simson
+model: KR 51 Schwalbe
+aliases: [KR51, KR 51, Schwalbe, Simson Schwalbe KR 51]
+years: { from: 1964, to: 1977 }
+market: EU
+sources:
+  - id: manual
+    kind: MANUFACTURER
+    title: VEB Fahrzeug- und Gerätewerk Simson Suhl, Betriebsanleitung für Simson Kleinfahrzeuge – Kleinroller „Schwalbe“ KR 51 (Abschrift als PDF)
+    url: https://www.mz-und-simson.de/simson/betriebsanleitungen/Betriebsanleitung_KR51_1_Schwalbe.pdf
+    locator: "4.6 Pflegeschema (S. 20–21); S. 6 Technische Daten (Zündung, Zündkerze); S. 7–9 Kraftstoff und Getriebeöl; S. 19–20 Getriebeöl und Kette; S. 27 Unterbrecher"
+    retrieved: 2026-12-03
+tasks:
+  - key: gear-oil
+    intervalKm: 8000
+    firstDueKm: 500
+    sources: [manual]
+    details:
+      - { label: oil, value: "Motoröl 76 cSt bei 50 °C (kein Getriebeöl), vorher mit Spülöl durchspülen", quantity: "500 cm³", sources: [manual] }
+  - key: gear-oil-level
+    intervalKm: 1000
+    sources: [manual]
+  - key: contact-breaker
+    intervalKm: 2000
+    firstDueKm: 1000
+    sources: [manual]
+    name: { de: "Zündkerze, Unterbrecher und Zündzeitpunkt prüfen", en: "Check spark plug, contact breaker and ignition timing" }
+    details:
+      - { label: breaker-gap, value: "0,4 mm (0,35–0,45 mm)", sources: [manual] }
+      - { label: ignition-timing, value: "1,5 mm vor OT", sources: [manual] }
+      - { label: spark-plug, value: M14-280, sources: [manual] }
+      - { label: electrode-gap, value: "0,4 mm", sources: [manual] }
+  - key: fuel-filter
+    intervalKm: 1000
+    sources: [manual]
+    plausibilityException: Gemeint ist das Reinigen des Siebs im Kraftstoffhahn, kein Filterwechsel; Herstellervorgabe alle 1.000 km.
+    name: { de: Kraftstoffsieb im Kraftstoffhahn reinigen, en: Clean fuel strainer in the fuel tap }
+    description:
+      de: Kraftstoffhahn abbauen und das Sieb darin reinigen.
+      en: Remove the fuel tap and clean its strainer.
+  - key: air-filter
+    intervalKm: 1000
+    sources: [manual]
+    plausibilityException: Nassluftfilter mit Metallgewebe, der nur gereinigt und neu geölt wird; Herstellervorgabe alle 1.000 km.
+    name: { de: Nassluftfilter reinigen und ölen, en: Clean and oil wet air filter }
+    description:
+      de: Filtereinsatz in Waschbenzin auswaschen, in Luftfilteröl oder dünnes Motoröl tauchen und abtropfen lassen.
+      en: Wash the filter insert in white spirit, dip it in air filter oil or thin engine oil and let it drain.
+  - key: drive-chain-check
+    intervalKm: 1000
+    sources: [manual]
+    details:
+      - { label: chain-slack, value: "etwa 2 cm (unteres Trum, mit einer Person belastet)", sources: [manual] }
+  - key: drive-chain-lube
+    intervalKm: 2000
+    sources: [manual]
+    details:
+      - { label: chain-lube, value: dickflüssiges Motoröl, sources: [manual] }
+  - key: wheel-bearing-regrease
+    intervalKm: 8000
+    sources: [manual]
+  - key: steering-head-bearing
+    intervalKm: 8000
+    sources: [manual]
+  - key: brake-cam-lube
+    intervalKm: 8000
+    sources: [manual]
+notes:
+  de: "Zweitakter mit Gemischschmierung: bis 500 km 25:1, danach 33:1; einen Motorölwechsel gibt es nicht. Die Betriebsanleitung liegt nur als Abschrift vor. Das Pflegeschema nennt Getriebeölwechsel, Rad- und Lenkungslager, Bremsmechanismus und Tachoantrieb „alle 8.000 bis 10.000 km“; die Vorlage nimmt den unteren Wert. Einmalig: Achsen, Zylinderdeckel, Auspuffschellen und Vergaser nach 250 km nachziehen, alle anderen Schrauben nach 500–1.000 km, Elektrodenabstand nach 300 km prüfen. Außerdem laut Pflegeschema: alle 1.000 km Schalt- und Gasdrehgriff abschmieren, Kupplungsspiel (2–4 mm), Bremsen und Schaltung prüfen; alle 2.000 km Vergaser reinigen und einstellen; alle 5.000 km (erstmals nach 2.000 km) Zylinderdeckel, Kolbenboden und Auspuff reinigen; alle 8.000–10.000 km Seilzüge und Tachowelle ölen und die Reibungsstoßdämpfer der Federbeine reinigen; Bowdenzüge und Tachowelle außerdem bei der jährlichen Generalreinigung mit Graphitöl schmieren. Unterbrecherfilz mit Hypoid-Getriebeöl schmieren. Die Baujahre stehen nicht in der Betriebsanleitung."
+  en: "Two-stroke engine with mixture lubrication: 25:1 up to 500 km, 33:1 afterwards; there is no engine oil change. The owner's manual is only available as a transcription. The care schedule gives gear oil change, wheel and steering bearings, brake mechanism and speedometer drive 'every 8,000 to 10,000 km'; the template uses the lower value. Once: retighten axles, cylinder head, exhaust clamps and carburettor after 250 km, all other screws after 500–1,000 km, check the electrode gap after 300 km. Also in the care schedule: every 1,000 km lubricate shift and throttle grips, check clutch play (2–4 mm), brakes and gear shift; every 2,000 km clean and adjust the carburettor; every 5,000 km (first after 2,000 km) clean cylinder head, piston crown and exhaust; every 8,000–10,000 km oil cables and speedometer shaft and clean the friction dampers of the struts; also lubricate cables and speedometer shaft with graphite oil at the yearly general cleaning. Lubricate the breaker felt with hypoid gear oil. The model years are not stated in the owner's manual."

@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: simson-kr51-2-1980
+type: SCOOTER
+make: Simson
+model: KR 51/2 Schwalbe
+aliases: [KR51/2, KR 51/2, KR 51/2 N, KR 51/2 E, KR 51/2 L, KR51/2 L, Schwalbe KR 51/2]
+years: { from: 1980, to: 1986 }
+market: EU
+sources:
+  - id: manual
+    kind: MANUFACTURER
+    title: VEB Fahrzeug- und Jagdwaffenwerk „Ernst Thälmann“ Suhl, Betriebsanleitung für die Simson-Kleinkrafträder S 51 und KR 51/2 (Abschrift als PDF, Seitenzahlen der PDF-Fassung)
+    url: https://schwalbe-homepage.de/Manual/SchwalbeBetriebsanleitung.pdf
+    locator: "6.3 Schema der Pflege und Wartung (S. 47–50, vollständig auch unter schwalbe-homepage.de/Manual/6_3.html); 6.1 Technisches Blatt KR 51/2 L (S. 43); S. 8 Tanken; S. 18 Bremsnocken; S. 20 Kette; S. 31 Getriebeöl"
+    retrieved: 2026-12-03
+  - id: repair-supplement
+    kind: MANUFACTURER
+    title: VEB Fahrzeug- und Jagdwaffenwerk „Ernst Thälmann“ Suhl, Ergänzung zur Reparaturanleitung für Simson-Kleinkrafträder, Motoren M 531/M 541 (S 51 und KR 51/2, Abschrift als PDF)
+    url: https://skuteryostrow.home.pl/download/simson_mz/serwisowkaS51-.pdf
+    locator: "Technische Daten: Mischungsverhältnis, Getriebeöl (S. 5–6), Lichtmaschine und Zündung je Motor M 531 KFR (N), M 541 KFR (E), M 541/1 KFR (L) (S. 7), Zündkerze (S. 8)"
+    retrieved: 2026-12-03
+tasks:
+  - key: inspection
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [manual]
+    details:
+      - { label: spark-plug, value: M 14-260, sources: [manual, repair-supplement] }
+      - { label: electrode-gap, value: "0,4 mm", sources: [manual, repair-supplement] }
+      - { label: ignition-timing, value: "1,8 mm vor OT", sources: [manual, repair-supplement] }
+      - { label: breaker-gap, value: "0,4 ± 0,05 mm (nur KR 51/2 N und E; die L hat elektronische Zündung)", sources: [repair-supplement] }
+  - key: drive-chain-check
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [manual]
+    name: { de: Antriebskette spannen und Radspur prüfen, en: Adjust drive chain and check wheel alignment }
+    description:
+      de: Durchhang des unteren Kettentrums mit Fahrer auf dem Fahrzeug prüfen und einstellen; Spur der Räder prüfen.
+      en: Check and adjust the slack of the lower chain run with the rider seated; check wheel alignment.
+    details:
+      - { label: chain-slack, value: "etwa 20 mm (unteres Trum, mit einer Person belastet)", sources: [manual] }
+  - key: drive-chain-lube
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [manual]
+    name: { de: Antriebskette fetten, en: Grease drive chain }
+    description:
+      de: Die Kette läuft in geschlossenen Gummi-Kettenschutzschläuchen; diese innen fetten.
+      en: The chain runs in enclosed rubber chain guard tubes; grease their inside.
+  - key: battery-check
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [manual]
+  - key: fuel-filter
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [manual]
+    plausibilityException: Gemeint ist das Reinigen des Siebs im Kraftstoffhahn, kein Filterwechsel; Herstellervorgabe im 5.000er-Rhythmus.
+    name: { de: Kraftstoffsieb im Kraftstoffhahn reinigen, en: Clean fuel strainer in the fuel tap }
+    description:
+      de: Kraftstoffhahn abbauen und das Sieb darin reinigen.
+      en: Remove the fuel tap and clean its strainer.
+  - key: air-filter
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [manual]
+    name: { de: Nassluftfilter reinigen und ölen, en: Clean and oil wet air filter }
+    description:
+      de: Filtereinsatz in Waschbenzin auswaschen, mit frischem Motoröl tränken und gut abtropfen lassen.
+      en: Wash the filter element in white spirit, soak it in fresh engine oil and let it drain well.
+  - key: steering-head-bearing
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [manual]
+  - key: gear-oil-level
+    intervalKm: 5000
+    firstDueKm: 3000
+    sources: [manual]
+  - key: gear-oil
+    intervalKm: 5000
+    intervalMonths: 18
+    firstDueKm: 8000
+    sources: [manual]
+    details:
+      - { label: oil, value: "legiertes Getriebeöl GL 60, vorher mit Spülöl durchspülen", quantity: "400 cm³", sources: [manual, repair-supplement] }
+  - key: wheel-bearing-regrease
+    intervalKm: 5000
+    firstDueKm: 5000
+    sources: [manual]
+  - key: brake-cam-lube
+    intervalKm: 5000
+    firstDueKm: 5000
+    sources: [manual]
+    details:
+      - { label: part, value: "Bremsnockenwelle und Nockenfläche; Hochtemperaturfett", sources: [manual] }
+notes:
+  de: "Zweitakter mit Gemischschmierung 50:1, in der Einfahrzeit (500–1.000 km) 33:1; einen Motorölwechsel gibt es nicht. Die Betriebsanleitung gilt für S 51 und KR 51/2 und liegt nur als Abschrift vor; ihr Technisches Blatt beschreibt die KR 51/2 L, die Motordaten von N und E stammen aus der Ergänzung zur Reparaturanleitung. Das Schema nennt Termine bei 70–100, 500–600, 3.000, 5.000, 8.000, 11.000 und 15.000 km. Die Vorlage bildet einen 5.000er-Rhythmus ab, beginnend mit dem ersten Termin der Aufgabe, wie bei SR50 und S51. Steht das Fahrzeug noch unter 15.000 km (neu oder Motor revidiert), gelten die übrigen Termine der Tabelle: Motor, Schrauben, Lenkungslager, Radlagerspiel, Getriebeölstand und Luftfilter nach 3.000 km erst wieder bei 8.000 und 15.000 km; Getriebeöl nach 500–600 km (Garantiedurchsicht), dann bei 8.000 und 15.000 km, spätestens nach anderthalb bis zwei Jahren (die Vorlage nimmt 18 Monate). Zur Inspektion gehören laut Schema: Motor und Schrauben prüfen, Zündanlage und Vergasereinstellung prüfen, elektrische Anlage, Bedienelemente, freien Radlauf und Radlagerspiel prüfen; außerdem Zylinderdeckel, Kolbenboden und Auspuff bei 5.000, 11.000 und 15.000 km reinigen, Bowdenzüge, Tachowelle und Drehgriff bei 3.000, 8.000 und 15.000 km schmieren. Brems- und Kupplungshebel: 10–20 mm Spiel. Die Baujahre stehen nicht in den Quellen."
+  en: "Two-stroke engine with mixture lubrication 50:1, 33:1 during running-in (500–1,000 km); there is no engine oil change. The owner's manual covers S 51 and KR 51/2 and is only available as a transcription; its technical sheet describes the KR 51/2 L, the engine data of N and E come from the supplement to the repair manual. The schedule lists checks at 70–100, 500–600, 3,000, 5,000, 8,000, 11,000 and 15,000 km. The template uses a 5,000 km rhythm starting with each task's first check, as for SR50 and S51. While the vehicle is below 15,000 km (new or engine overhauled), the other checks of the table apply: engine, screws, steering bearing, wheel bearing play, gear oil level and air filter after 3,000 km only again at 8,000 and 15,000 km; gear oil after 500–600 km (warranty check), then at 8,000 and 15,000 km, at the latest after one and a half to two years (the template uses 18 months). According to the schedule the inspection includes: check engine and screws, ignition and carburettor setting, electrics, controls, free wheel rotation and wheel bearing play; also clean cylinder head, piston crown and exhaust at 5,000, 11,000 and 15,000 km, lubricate cables, speedometer shaft and twist grip at 3,000, 8,000 and 15,000 km. Brake and clutch levers: 10–20 mm play. The model years are not stated in the sources."
