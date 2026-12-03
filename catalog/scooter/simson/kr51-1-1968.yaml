@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: simson-kr51-1-1968
+type: SCOOTER
+make: Simson
+model: KR 51/1 Schwalbe
+aliases: [KR51/1, KR 51/1, KR 51/1 F, KR 51/1 K, KR 51/1 S, KR51/1 S, Schwalbe KR 51/1]
+years: { from: 1968, to: 1980 }
+market: EU
+sources:
+  - id: manual
+    kind: MANUFACTURER
+    title: VEB Fahrzeug- und Jagdwaffenwerk „Ernst Thälmann“ Suhl, Betriebsanleitung für Simson Kleinfahrzeuge, Ausgabe 1973 (Abschrift als PDF)
+    url: https://simsonmuzeum.cz/wp-content/uploads/2017/09/Betriebsanleitung_Simson-Fahrzeuge.pdf
+    locator: "4.3 Schmier- und Pflegeschema (S. 16–17); S. 3 Mischungsverhältnis; S. 7–8 Technische Daten KR 51/1; S. 22 Getriebeöl; S. 26 Kettendurchhang"
+    retrieved: 2026-12-03
+  - id: supplement-s
+    kind: MANUFACTURER
+    title: VEB Fahrzeug- und Gerätewerk Simson Suhl, Ergänzung zur Betriebsanleitung für Simson Kleinroller Schwalbe (KR 51/1 S, Abschrift als PDF)
+    url: https://simsonmuzeum.cz/wp-content/uploads/2017/09/Ergaenzung_Betriebsanleitung_KR511S.pdf
+    locator: "S. 5 Getriebeöl; S. 9 Ölwechselfristen"
+    retrieved: 2026-12-03
+tasks:
+  - key: gear-oil
+    intervalKm: 7000
+    intervalMonths: 18
+    firstDueKm: 8000
+    sources: [manual, supplement-s]
+    details:
+      - { label: oil, value: "Getriebeöl 60 cSt (7,5 °E) bei 50 °C; KR 51/1 S: Einheitsöl 36 oder EP 80", quantity: "0,5 l", sources: [manual, supplement-s] }
+  - key: contact-breaker
+    intervalKm: 3000
+    firstDueKm: 2000
+    sources: [manual]
+    name: { de: "Zündkerze, Unterbrecher und Zündzeitpunkt prüfen", en: "Check spark plug, contact breaker and ignition timing" }
+    details:
+      - { label: breaker-gap, value: "0,4 mm", sources: [manual] }
+      - { label: ignition-timing, value: "1,5 mm vor OT", sources: [manual] }
+      - { label: spark-plug, value: MM14-280, sources: [manual] }
+      - { label: electrode-gap, value: "0,4 mm", sources: [manual] }
+  - key: air-filter
+    intervalKm: 3000
+    firstDueKm: 2000
+    sources: [manual]
+    name: { de: Nassluftfilter reinigen und ölen, en: Clean and oil wet air filter }
+    description:
+      de: Filter in Waschbenzin auswaschen, in frischem Luftfilteröl tränken und abtropfen lassen.
+      en: Wash the filter in white spirit, soak it in fresh air filter oil and let it drain.
+  - key: fuel-filter
+    intervalKm: 6000
+    firstDueKm: 2000
+    sources: [manual]
+    plausibilityException: Gemeint ist das Reinigen des Siebs im Kraftstoffhahn, kein Filterwechsel; Herstellervorgabe bei 2.000, 8.000 und 15.000 km.
+    name: { de: Kraftstoffsieb im Kraftstoffhahn reinigen, en: Clean fuel strainer in the fuel tap }
+    description:
+      de: Kraftstoffhahn abbauen und das Sieb darin reinigen.
+      en: Remove the fuel tap and clean its strainer.
+  - key: drive-chain-check
+    intervalKm: 3000
+    firstDueKm: 5000
+    sources: [manual]
+    details:
+      - { label: chain-slack, value: "etwa 20 mm", sources: [manual] }
+  - key: drive-chain-lube
+    intervalKm: 6000
+    firstDueKm: 5000
+    sources: [manual]
+    details:
+      - { label: chain-lube, value: Abschmierfett, sources: [manual] }
+  - key: wheel-bearing-regrease
+    intervalKm: 7000
+    firstDueKm: 8000
+    sources: [manual]
+  - key: steering-head-bearing
+    intervalKm: 7000
+    firstDueKm: 8000
+    sources: [manual]
+  - key: brake-cam-lube
+    intervalKm: 7000
+    firstDueKm: 8000
+    sources: [manual]
+notes:
+  de: "Zweitakter mit Gemischschmierung 1:50, in der Einfahrzeit (500 km) 1:33 (gilt ab den im Nachtrag genannten Motornummern); einen Motorölwechsel gibt es nicht. Die Betriebsanleitung liegt nur als Abschrift vor; ein Scan derselben Ausgabe bei ManualsLib hat die gleiche Seitenaufteilung. Das Schema nennt Termine bei 50–70, 500–600, 2.000, 5.000, 8.000, 11.000 und 15.000 km und endet dort. Die Vorlage setzt die Abstände der Tabelle fort: Zündung, Luftfilter und Kettenspannung etwa alle 3.000 km, Getriebeöl, Rad- und Lenkungslager, Bremsmechanismus und Tachoantrieb alle 7.000 km ab 8.000 km. Zusätzlich: erster Getriebeölwechsel nach 500–600 km, Getriebeöl spätestens nach anderthalb Jahren (beim KR 51/1 S laut Ergänzung danach alle 8.000 km); Kette auch bei 500–600 km fetten und spannen. Außerdem laut Schema: bei 2.000 bis 15.000 km Bowdenzüge und Tachowelle ölen, Drehgriff abschmieren, Unterbrecherfilz mit Spezialöl versehen, Federbeine prüfen; bei 5.000 und 11.000 km Zylinderdeckel, Kolbenboden und Auspuff reinigen; bei 50–70, 500–600, 5.000 und 15.000 km alle Schraubverbindungen und das Lenkungslagerspiel prüfen. Brems- und Kupplungshebel: 10–20 mm Spiel. Eine ältere Abschrift der Anleitung ohne die Spalten 50–70 und 500–600 km nennt das Kettenfetten bei 2.000 statt 500–600 km. Die Baujahre stehen nicht in der Betriebsanleitung. Die KR 51/1 SAF ist nicht gesondert erfasst."
+  en: "Two-stroke engine with mixture lubrication 1:50, 1:33 during running-in (500 km) (applies from the engine numbers named in the insert); there is no engine oil change. The owner's manual is only available as a transcription; a scan of the same edition on ManualsLib has the same pagination. The schedule lists checks at 50–70, 500–600, 2,000, 5,000, 8,000, 11,000 and 15,000 km and ends there. The template continues the table's spacing: ignition, air filter and chain tension about every 3,000 km, gear oil, wheel and steering bearings, brake mechanism and speedometer drive every 7,000 km from 8,000 km. In addition: first gear oil change after 500–600 km, gear oil at the latest after one and a half years (KR 51/1 S: every 8,000 km afterwards according to the supplement); also grease and tension the chain at 500–600 km. Also in the schedule: at 2,000 to 15,000 km oil cables and speedometer shaft, lubricate the twist grip, apply special oil to the breaker felt, check the struts; at 5,000 and 11,000 km clean cylinder head, piston crown and exhaust; at 50–70, 500–600, 5,000 and 15,000 km check all screw connections and steering bearing play. Brake and clutch levers: 10–20 mm play. An older transcription of the manual without the 50–70 and 500–600 km columns lists chain greasing at 2,000 instead of 500–600 km. The model years are not stated in the owner's manual. The KR 51/1 SAF is not covered separately."
