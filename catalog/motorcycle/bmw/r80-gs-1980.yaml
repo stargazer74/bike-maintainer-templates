@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: bmw-r80-gs-1980
+type: MOTORCYCLE
+make: BMW
+model: R 80 G/S
+aliases: [R80G/S, R80 G/S, R80GS PD, R 80 G/S Paris-Dakar, R80G/S Paris Dakar, R 80 G/S PD]
+years: { from: 1980, to: 1987 }
+market: EU
+sources:
+  - id: hornig
+    kind: DEALER
+    title: Hornig, Maintenance intervals / Service for BMW R 80 models (Arbeiten je Service, Technical data)
+    url: https://motorcycleparts-hornig.com/BMW-R-80-Model/Maintenance-interval-service/
+    locator: Running-in Check 1.000 km; 10.000 km service (30.000/50.000 km); 20.000 km service (40.000/60.000 km); Technical data, Spalte "BMW R80G/S (80-87)" und "BMW R80G/S Paris Dakar (84-87)"
+    retrieved: 2026-12-03
+tasks:
+  - key: engine-oil
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [hornig]
+    details:
+      - { label: oil, value: "SAE 20W-50, mind. API SE", quantity: "2,25 l mit Filterwechsel (2,0 l ohne)", sources: [hornig] }
+  - key: oil-filter
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [hornig]
+  - key: gear-oil
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [hornig]
+    details:
+      - { label: oil, value: "SAE 90 GL-5", quantity: "800 ml", sources: [hornig] }
+  - key: final-drive-oil
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [hornig]
+    details:
+      - { label: oil, value: "SAE 90 GL-5", quantity: "350 ml", sources: [hornig] }
+  - key: fork-oil
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [hornig]
+    details:
+      - { label: oil, value: "SAE 5W/10W, 230 ml je Holm (Paris-Dakar 220 ml)", sources: [hornig] }
+  - key: valve-clearance
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [hornig]
+  - key: spark-plugs
+    intervalKm: 20000
+    sources: [hornig]
+    details:
+      - { label: spark-plug, value: "NGK BP6ES (alternativ NGK BPR6EIX)", sources: [hornig] }
+  - key: air-filter
+    intervalKm: 20000
+    sources: [hornig]
+  - key: brake-pads-check
+    intervalKm: 20000
+    sources: [hornig]
+  - key: steering-head-bearing
+    intervalKm: 20000
+    sources: [hornig]
+  - key: brake-fluid
+    intervalMonths: 12
+    sources: [hornig]
+    details:
+      - { label: fluid, value: DOT 4, sources: [hornig] }
+  - key: battery-check
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [hornig]
+  - key: inspection
+    intervalKm: 10000
+    firstDueKm: 1000
+    sources: [hornig]
+notes:
+  de: Einfahrkontrolle nach 1.000 km, danach Service alle 10.000 km; beim Service nach 20.000, 40.000 und 60.000 km kommen Zündkerzen, Luftfilter, Bremsbeläge und Lenkkopflager dazu. Bei jedem Service außerdem Vergaser synchronisieren, Schwimmerkammern reinigen und Ventilspiel einstellen. Bremsflüssigkeit mindestens einmal im Jahr. Alle Angaben stammen vom Händler Hornig, nicht aus einem BMW-Handbuch; die Zahlenwerte für Ventilspiel und Elektrodenabstand fehlen noch.
+  en: Running-in check after 1,000 km, then a service every 10,000 km; the service at 20,000, 40,000 and 60,000 km adds spark plugs, air filter, brake pads and steering head bearing. Every service also includes synchronising the carburettors, cleaning the float chambers and adjusting the valve clearance. Brake fluid at least once a year. All data come from the dealer Hornig, not from a BMW manual; the values for valve clearance and electrode gap are still missing.
