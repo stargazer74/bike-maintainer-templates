@@ -31,10 +31,17 @@ eclipse-temurin:25-jdk ./mvnw -Dmaven.repo.local=/tmp/.m2/repository verify`.
   designation, facelift information), not just the year of the manual you found; the file name carries the first
   year. A new file starts when the schedule changes (facelift, new engine, other intervals). Leave a neighbouring
   year out unless a source shows it has the same schedule. Ranges of a model must not overlap.
-- **Priorities:** older models first (model year up to 2018), chosen by the vehicle stock in Germany (KBA), because
-  their owners are the ones who do their own maintenance. Capture the details a mechanic needs whenever the source
-  states them: oil grade and quantity, valve clearance intake/exhaust, spark plug and gap, chain slack, coolant and
-  brake fluid.
+- **Priorities:** classics and older motorcycles that owners maintain themselves first – roughly the carburettor era up
+  to the mid-2000s (a guideline, no fixed model-year limit). Modern models (fuel injection, lots of electronics) come
+  later and with low priority, because hardly anyone services them themselves. Within that focus, order by the vehicle
+  stock in Germany (KBA). Capture the details a mechanic needs whenever the source states them: oil grade and
+  quantity, valve clearance intake/exhaust, spark plug and gap, chain slack, coolant and brake fluid; for classics also
+  contact-breaker gap, ignition timing and mixture ratio (two-strokes) once `tasks.yaml` knows them.
+- **Sources for classics:** manufacturer PDFs are rarely online for old models. Allowed: scanned owner's and repair
+  manuals of the manufacturer (`MANUFACTURER`), workshop manuals (`PRESS`, see below), dealer pages (`DEALER`). Never
+  invent a value; without a reachable source the model stays without a template. Photos of maintenance tables
+  provided by users are welcome, as a source only with a note on where they come from and without number plates or
+  other vehicle or personal data.
 - **Workshop manuals** (Haynes, Bucheli etc.) are allowed as secondary sources (`REPAIR_PORTAL` is not right for
   them; use `PRESS`): values with page reference only, never text.
 - **Out-of-range values:** check twice against the source, then `plausibilityException` with the reason. Never widen
