@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: suzuki-gsf1200-2001
+type: MOTORCYCLE
+make: Suzuki
+model: GSF 1200 Bandit
+aliases: [GSF1200, GSF1200S, GSF 1200 S, Bandit 1200, Bandit 1200 S, GSF1200K1, GSF1200SK1, GSF1200K2, GSF1200SK2]
+years: { from: 2001, to: 2002 }
+market: EU
+sources:
+  - id: sm-2001
+    kind: MANUFACTURER
+    title: Suzuki GSF1200S/GSF1200 Service Manual (99500-39201-01E) with supplements GSF1200K1 ('01) and GSF1200K2/SK2 ('02), copy hosted by litetek.co
+    url: https://litetek.co/docs/Manual_Service_Suzuki_GSF1200_2001.pdf
+    locator: "Periodic Maintenance Chart p. 2-2 (PDF p. 15); Valve clearance p. 2-4; Spark plugs p. 2-6; Engine oil and filter p. 2-10; Clutch fluid p. 2-13; Drive chain p. 2-15; Engine oil and brake fluid p. 1-5; chapter 9 (K2): same specification and service data as K1"
+    retrieved: 2026-12-04
+tasks:
+  - key: engine-oil
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [sm-2001]
+    details:
+      - { label: oil, value: "SAE 10W-40, API SF oder SG", quantity: "3,5 l mit Filterwechsel (3,3 l ohne)", sources: [sm-2001] }
+  - key: oil-filter
+    intervalKm: 18000
+    intervalMonths: 18
+    firstDueKm: 1000
+    sources: [sm-2001]
+  - key: air-filter
+    intervalKm: 18000
+    intervalMonths: 18
+    sources: [sm-2001]
+  - key: spark-plugs
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [sm-2001]
+    details:
+      - { label: spark-plug, value: "NGK JR9B", sources: [sm-2001] }
+      - { label: electrode-gap, value: "0,6–0,7 mm", sources: [sm-2001] }
+  - key: valve-clearance
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [sm-2001]
+    details:
+      - { label: clearance-intake, value: "0,10–0,15 mm (kalt)", sources: [sm-2001] }
+      - { label: clearance-exhaust, value: "0,18–0,23 mm (kalt)", sources: [sm-2001] }
+  - key: carburettor-sync
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [sm-2001]
+  - key: clutch-fluid
+    intervalMonths: 24
+    sources: [sm-2001]
+    details:
+      - { label: fluid, value: DOT 4, sources: [sm-2001] }
+  - key: drive-chain-lube
+    intervalKm: 1000
+    sources: [sm-2001]
+  - key: drive-chain-check
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [sm-2001]
+    details:
+      - { label: chain-slack, value: "20–30 mm", sources: [sm-2001] }
+  - key: brake-pads-check
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [sm-2001]
+  - key: brake-fluid
+    intervalMonths: 24
+    sources: [sm-2001]
+    details:
+      - { label: fluid, value: DOT 4, sources: [sm-2001] }
+  - key: steering-head-bearing
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [sm-2001]
+  - key: inspection
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [sm-2001]
+notes:
+  de: Erste Inspektion nach 1.000 km, danach alle 6.000 km oder 6 Monate (Motoröl, Leerlauf, Gaszug, Kette, Bremsen, Reifen, Fahrwerksschrauben). Alle 12.000 km kommen Ventilspiel, Zündkerzen, Vergasersynchronisation, Lenkkopf, Gabel und Federbein dazu, alle 18.000 km Ölfilter und Luftfilter. Brems- und Kupplungsflüssigkeit (hydraulische Kupplung) alle zwei Jahre, Brems- und Kupplungsschläuche alle vier Jahre. Gilt für die zweite Generation K1/K2 (mit und ohne Halbverkleidung); die erste Generation (1996–2000) und die Baujahre ab 2003 fehlen noch.
+  en: First service after 1,000 km, then every 6,000 km or 6 months (engine oil, idle speed, throttle cable, chain, brakes, tyres, chassis fasteners). Every 12,000 km add valve clearance, spark plugs, carburettor synchronisation, steering, fork and rear shock; every 18,000 km oil filter and air filter. Brake and clutch fluid (hydraulic clutch) every two years, brake and clutch hoses every four years. Applies to the second generation K1/K2 (with and without half fairing); the first generation (1996–2000) and model years from 2003 are still missing.

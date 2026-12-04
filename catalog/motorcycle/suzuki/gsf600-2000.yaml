@@ -1,0 +1,94 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: suzuki-gsf600-2000
+type: MOTORCYCLE
+make: Suzuki
+model: GSF 600 Bandit
+aliases: [GSF600, GSF600S, GSF 600 S, Bandit 600, Bandit 600 S, GSF600Y, GSF600SY, GSF600K1, GSF600SK1, GSF600K2, GSF600SK2]
+years: { from: 2000, to: 2002 }
+market: EU
+sources:
+  - id: sm-2000
+    kind: MANUFACTURER
+    title: Suzuki GSF600S/GSF600 Service Manual, 2000 model (GSF600SY/GSF600Y), scan on the Internet Archive
+    url: https://archive.org/details/suzuki-bandit-gsf600-manual-2000
+    locator: "Periodic Maintenance Chart p. 2-2; Valve clearance p. 2-4; Spark plugs p. 2-6; Engine oil and filter p. 2-10; Drive chain p. 2-15; Engine oil and brake fluid p. 1-5"
+    retrieved: 2026-12-04
+  - id: sm-2002
+    kind: MANUFACTURER
+    title: Suzuki GSF600S/GSF600 Service Manual (99500-36102-01E) with supplements GSF600K1/SK1 ('01) and GSF600K2/SK2 ('02), copy hosted by moto4.ru
+    url: https://old.moto4.ru/manuals/suzuki_gsf650/suzuki_gsf_600_s_2000_2002-service_manual.pdf
+    locator: "Periodic Maintenance Chart p. 2-2 (PDF p. 15); chapters 9 and 10 (K1, K2): only service data differ, no change to the maintenance chart; Service data: spark plug NGK CR9EK, oil 3 500 ml with filter, chain slack 25–35 mm, DOT 4"
+    retrieved: 2026-12-04
+tasks:
+  - key: engine-oil
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [sm-2000, sm-2002]
+    details:
+      - { label: oil, value: "SAE 10W-40, API SF oder SG", quantity: "3,5 l mit Filterwechsel (3,3 l ohne)", sources: [sm-2000, sm-2002] }
+  - key: oil-filter
+    intervalKm: 18000
+    intervalMonths: 18
+    firstDueKm: 1000
+    sources: [sm-2000, sm-2002]
+  - key: air-filter
+    intervalKm: 18000
+    intervalMonths: 18
+    sources: [sm-2000, sm-2002]
+  - key: spark-plugs
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [sm-2000, sm-2002]
+    details:
+      - { label: spark-plug, value: "NGK CR9EK oder DENSO U27ETR", sources: [sm-2000, sm-2002] }
+      - { label: electrode-gap, value: "0,6–0,7 mm", sources: [sm-2000, sm-2002] }
+  - key: valve-clearance
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [sm-2000, sm-2002]
+    details:
+      - { label: clearance-intake, value: "0,10–0,15 mm (kalt)", sources: [sm-2000, sm-2002] }
+      - { label: clearance-exhaust, value: "0,18–0,23 mm (kalt)", sources: [sm-2000, sm-2002] }
+  - key: fuel-filter
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [sm-2000, sm-2002]
+  - key: carburettor-sync
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [sm-2000, sm-2002]
+  - key: drive-chain-lube
+    intervalKm: 1000
+    sources: [sm-2000, sm-2002]
+  - key: drive-chain-check
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [sm-2000, sm-2002]
+    details:
+      - { label: chain-slack, value: "25–35 mm", sources: [sm-2000, sm-2002] }
+  - key: brake-pads-check
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [sm-2000, sm-2002]
+  - key: brake-fluid
+    intervalMonths: 24
+    sources: [sm-2000, sm-2002]
+    details:
+      - { label: fluid, value: DOT 4, sources: [sm-2000, sm-2002] }
+  - key: steering-head-bearing
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [sm-2000, sm-2002]
+  - key: inspection
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [sm-2000, sm-2002]
+notes:
+  de: Erste Inspektion nach 1.000 km, danach alle 6.000 km oder 6 Monate (Motoröl, Leerlauf, Gaszug, Kupplungszug, Kette, Bremsen, Reifen, Fahrwerksschrauben). Alle 12.000 km kommen Ventilspiel, Zündkerzen, Kraftstofffilter, Vergasersynchronisation, Lenkkopf, Gabel und Federbein dazu, alle 18.000 km Ölfilter und Luftfilter. Bremsflüssigkeit alle zwei Jahre, Kraftstoff- und Bremsschläuche alle vier Jahre. Seilzugkupplung, daher keine Kupplungsflüssigkeit. Gilt für die zweite Generation (GSF600Y/K1/K2, mit und ohne Halbverkleidung); die erste Generation (1995–1999) und die Baujahre 2003–2004 fehlen noch.
+  en: First service after 1,000 km, then every 6,000 km or 6 months (engine oil, idle speed, throttle cable, clutch cable, chain, brakes, tyres, chassis fasteners). Every 12,000 km add valve clearance, spark plugs, fuel filter, carburettor synchronisation, steering, fork and rear shock; every 18,000 km oil filter and air filter. Brake fluid every two years, fuel and brake hoses every four years. Cable-operated clutch, so no clutch fluid. Applies to the second generation (GSF600Y/K1/K2, with and without half fairing); the first generation (1995–1999) and model years 2003–2004 are still missing.
