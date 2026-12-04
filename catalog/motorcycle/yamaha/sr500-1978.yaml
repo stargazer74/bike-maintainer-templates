@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: yamaha-sr500-1978
+type: MOTORCYCLE
+make: Yamaha
+model: SR 500
+aliases: [SR500, SR500E, SR 500 E, Yamaha SR500]
+years: { from: 1978, to: 1978 }
+market: EU
+sources:
+  - id: sm-1978
+    kind: MANUFACTURER
+    title: Yamaha 1978 SR500E Supplementary Service Manual (2J2-28197-70), English/French edition for North America, km schedule, copy hosted by dotheton.com
+    url: https://www.dotheton.com/downloads/SR500%20Service%20Manual.pdf
+    locator: "Periodic Maintenance and Lubrication Intervals (PDF p. 5–6, Unit km); Drive chain slack (PDF p. 15); Spark plug type and gap (PDF p. 41); Valve clearance (PDF p. 51); Engine oil quantity and grade (PDF p. 54); Ignition system C.D.I. (PDF p. 50 and 57)"
+    retrieved: 2026-12-04
+tasks:
+  - key: engine-oil
+    intervalKm: 3000
+    firstDueKm: 500
+    sources: [sm-1978]
+    details:
+      - { label: oil, value: "SAE 20W-40, API SE", quantity: "2,0 l ohne Filterwechsel, 2,1 l mit Filterwechsel (Gesamtmenge 2,4 l)", sources: [sm-1978] }
+  - key: oil-filter
+    intervalKm: 6000
+    firstDueKm: 500
+    sources: [sm-1978]
+  - key: oil-strainer
+    intervalKm: 6000
+    firstDueKm: 500
+    sources: [sm-1978]
+  - key: valve-clearance
+    intervalKm: 3000
+    firstDueKm: 500
+    plausibilityException: Laut Wartungstabelle alle 3.000 km (Einzylinder der 1970er Jahre), zweimal am Scan geprüft.
+    sources: [sm-1978]
+    details:
+      - { label: clearance-intake, value: "0,10 mm (kalt)", sources: [sm-1978] }
+      - { label: clearance-exhaust, value: "0,15 mm (kalt)", sources: [sm-1978] }
+  - key: fork-oil
+    intervalKm: 6000
+    plausibilityException: Laut Schmiertabelle Gabelöl alle 6.000 km ablassen und neu füllen, zweimal am Scan geprüft.
+    sources: [sm-1978]
+  - key: steering-head-bearing
+    intervalKm: 12000
+    sources: [sm-1978]
+  - key: wheel-bearing-regrease
+    intervalKm: 12000
+    sources: [sm-1978]
+  - key: drive-chain-lube
+    intervalKm: 500
+    sources: [sm-1978]
+  - key: drive-chain-check
+    intervalKm: 500
+    sources: [sm-1978]
+    details:
+      - { label: chain-slack, value: "20 mm", sources: [sm-1978] }
+  - key: brake-pads-check
+    intervalKm: 1500
+    firstDueKm: 500
+    sources: [sm-1978]
+  - key: battery-check
+    intervalKm: 1500
+    firstDueKm: 500
+    sources: [sm-1978]
+  - key: inspection
+    intervalKm: 1500
+    firstDueKm: 500
+    sources: [sm-1978]
+notes:
+  de: Erste Durchsicht nach 500 km, weitere bei 1.500 und 3.000 km. Danach alle 1.500 km Bremsen, Räder und Reifen, Batterie, Beleuchtung, Schraubverbindungen und Kupplung prüfen, Luftfilter reinigen; alle 3.000 km Motoröl wechseln, Ventilspiel, Zündkerze (NGK BP7ES oder Champion N-7Y, Abstand 0,7–0,8 mm) und Vergaser prüfen; alle 6.000 km Ölfilter und Ölsieb (zusätzlich schon bei 500 und 3.000 km), Gabelöl, Kompression und Zündzeitpunkt; alle 12.000 km Lenkkopf-, Rad- und Schwingenlager abschmieren. Kette alle 500 km prüfen und schmieren. Bremsflüssigkeit beim Zerlegen von Haupt- oder Bremszylinder wechseln, deren Dichtungen alle zwei Jahre, Bremsschläuche alle vier Jahre. CDI-Zündung, keine Unterbrecher. Die Quelle ist das Yamaha-Handbuch für das Modelljahr 1978 (nordamerikanische Ausgabe mit km-Tabelle); spätere Baujahre fehlen noch.
+  en: First check after 500 km, further checks at 1,500 and 3,000 km. Then every 1,500 km check brakes, wheels and tyres, battery, lights, fasteners and clutch, clean the air filter; every 3,000 km change the engine oil, check valve clearance, spark plug (NGK BP7ES or Champion N-7Y, gap 0.7–0.8 mm) and carburettor; every 6,000 km oil filter and oil strainer (also at 500 and 3,000 km), fork oil, compression and ignition timing; every 12,000 km grease the steering head, wheel and swingarm bearings. Check and lubricate the chain every 500 km. Change the brake fluid whenever the master or caliper cylinder is taken apart, their seals every two years, brake hoses every four years. CDI ignition, no contact breaker. The source is Yamaha's manual for the 1978 model year (North American edition with a km schedule); later model years are still missing.
