@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: honda-xl650v-2000
+type: MOTORCYCLE
+make: Honda
+model: XL 650 V Transalp
+aliases: [XL650V, XL 650V, Transalp 650, Transalp XL650V, RD10]
+years: { from: 2000, to: 2002 }
+market: EU
+sources:
+  - id: haynes
+    kind: PRESS
+    title: Haynes Service and Repair Manual Honda XL600V/XL650V Transalp and XRV750 Africa Twin (1987–2002), englische Ausgabe, Scan auf dem Internet Archive
+    url: https://archive.org/details/honda-xl-600-650-transalp-xrv-750-africa-twin-service-manual-haynes
+    locator: "Chapter 1 Routine maintenance and servicing: Specifications p. 1•2 (spark plugs, valve clearances, chain slack, oil capacity, coolant, brake fluid), Maintenance Schedule p. 1•3 (intervals recommended by Honda for the models covered)"
+    retrieved: 2026-12-04
+tasks:
+  - key: engine-oil
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [haynes]
+    details:
+      - { label: oil, value: "SAE 10W-40, API SE, SF oder SG", quantity: "2,6 l mit Filterwechsel (2,4 l ohne)", sources: [haynes] }
+  - key: oil-filter
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [haynes]
+  - key: air-filter
+    intervalKm: 18000
+    intervalMonths: 18
+    sources: [haynes]
+  - key: spark-plugs
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [haynes]
+    details:
+      - { label: spark-plug, value: "NGK DPR8EA-9 oder Denso X24EPR-U9", sources: [haynes] }
+      - { label: electrode-gap, value: "0,8–0,9 mm", sources: [haynes] }
+  - key: valve-clearance
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [haynes]
+    details:
+      - { label: clearance-intake, value: "0,13–0,17 mm (kalt)", sources: [haynes] }
+      - { label: clearance-exhaust, value: "0,18–0,22 mm (kalt)", sources: [haynes] }
+  - key: carburettor-sync
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [haynes]
+  - key: coolant
+    intervalKm: 36000
+    intervalMonths: 24
+    sources: [haynes]
+    details:
+      - { label: coolant, value: "Frostschutz auf Ethylenglykol-Basis mit Korrosionsschutz, 1:1 mit destilliertem Wasser", quantity: "ca. 2,0 l", sources: [haynes] }
+  - key: drive-chain-lube
+    intervalKm: 1000
+    sources: [haynes]
+    details:
+      - { label: chain-lube, value: "Getriebeöl SAE 80 oder 90 oder Kettenfett für O-Ring-Ketten", sources: [haynes] }
+  - key: drive-chain-check
+    intervalKm: 1000
+    sources: [haynes]
+    details:
+      - { label: chain-slack, value: "35–45 mm", sources: [haynes] }
+  - key: brake-pads-check
+    intervalKm: 6000
+    intervalMonths: 6
+    sources: [haynes]
+  - key: brake-fluid
+    intervalKm: 18000
+    intervalMonths: 24
+    sources: [haynes]
+    details:
+      - { label: fluid, value: DOT 4, sources: [haynes] }
+  - key: battery-check
+    intervalKm: 6000
+    intervalMonths: 6
+    sources: [haynes]
+  - key: steering-head-bearing
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [haynes]
+  - key: inspection
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [haynes]
+notes:
+  de: Erste Durchsicht nach 1.000 km. Danach alle 6.000 km oder 6 Monate Leerlauf, Bremsbeläge, Kupplung, Zündkerzen, Batterie, Räder und Reifen, Luftfilter und Kurbelgehäuseentlüftung prüfen; alle 12.000 km oder 12 Monate Zündkerzen und Motoröl mit Filter erneuern, Ventilspiel, Vergasersynchronisation, Kraftstoffsystem, Kühlsystem, Bremsen, Fahrwerk, Lenkkopflager, Schrauben und Sekundärluftsystem (PAIR) prüfen; Luftfilter alle 18.000 km oder 18 Monate. Bremsflüssigkeit alle 18.000 km oder zwei Jahre, Kühlmittel alle 36.000 km oder zwei Jahre. Kette alle 1.000 km prüfen und schmieren. Seilzugkupplung, daher keine Kupplungsflüssigkeit. Quelle ist ein Haynes-Werkstattbuch, das den Honda-Plan wiedergibt und selbst darauf hinweist, dass die Bedienungsanleitung abweichen kann; Baujahre ab 2003 fehlen noch.
+  en: First check after 1,000 km. Then every 6,000 km or 6 months check idle speed, brake pads, clutch, spark plugs, battery, wheels and tyres, air filter and crankcase breather; every 12,000 km or 12 months renew spark plugs and engine oil with filter, check valve clearance, carburettor synchronisation, fuel system, cooling system, brakes, suspension, steering head bearings, fasteners and the secondary air system (PAIR); air filter every 18,000 km or 18 months. Brake fluid every 18,000 km or two years, coolant every 36,000 km or two years. Check and lubricate the chain every 1,000 km. Cable-operated clutch, so no clutch fluid. The source is a Haynes workshop manual that reproduces Honda's schedule and itself notes that the owner's manual may differ; model years from 2003 are still missing.
