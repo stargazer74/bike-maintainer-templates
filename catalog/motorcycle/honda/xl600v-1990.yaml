@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: honda-xl600v-1990
+type: MOTORCYCLE
+make: Honda
+model: XL 600 V Transalp
+aliases: [XL600V, XL 600V, Transalp 600, Transalp XL600V, PD06]
+years: { from: 1990, to: 1990 }
+market: EU
+sources:
+  - id: om-1990
+    kind: MANUFACTURER
+    title: Honda Transalp XL600V Uso e manutenzione (© Honda Motor Co. 1990), italienische Ausgabe, Abschrift als PDF auf dem Internet Archive
+    url: https://archive.org/details/manuale-transalp-600-v
+    locator: "Programma di manutenzione (PDF S. 41–42); Olio motore (PDF S. 48); Candele (PDF S. 51); Catena di trasmissione (PDF S. 54–55); Liquido freni DOT 4 (PDF S. 18); Liquido refrigerante (PDF S. 22); Frizione, corsa a vuoto della leva (PDF S. 19); Dati tecnici (PDF S. 74)"
+    retrieved: 2026-12-04
+tasks:
+  - key: engine-oil
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1990]
+    details:
+      - { label: oil, value: "API SE, SF oder SG, Viskosität nach Außentemperatur", quantity: "2,4 l mit Filterwechsel (2,8 l nach Zerlegen)", sources: [om-1990] }
+  - key: oil-filter
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1990]
+  - key: air-filter
+    intervalKm: 18000
+    intervalMonths: 18
+    sources: [om-1990]
+  - key: spark-plugs
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [om-1990]
+    details:
+      - { label: spark-plug, value: "NGK DPR8EA-9 oder ND X24EPR-U9", sources: [om-1990] }
+      - { label: electrode-gap, value: "0,8–0,9 mm", sources: [om-1990] }
+  - key: valve-clearance
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1990]
+  - key: carburettor-sync
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1990]
+  - key: coolant
+    intervalKm: 36000
+    intervalMonths: 24
+    sources: [om-1990]
+    details:
+      - { label: coolant, value: "Frostschutz auf Ethylenglykol-Basis mit Korrosionsschutz für Aluminiummotoren", sources: [om-1990] }
+  - key: drive-chain-lube
+    intervalKm: 1000
+    sources: [om-1990]
+    details:
+      - { label: chain-lube, value: "Getriebeöl SAE 80 oder 90", sources: [om-1990] }
+  - key: drive-chain-check
+    intervalKm: 1000
+    sources: [om-1990]
+    details:
+      - { label: chain-slack, value: "35–45 mm", sources: [om-1990] }
+  - key: brake-pads-check
+    intervalKm: 6000
+    intervalMonths: 6
+    sources: [om-1990]
+  - key: brake-fluid
+    intervalKm: 18000
+    intervalMonths: 24
+    sources: [om-1990]
+    details:
+      - { label: fluid, value: DOT 4, sources: [om-1990] }
+  - key: battery-check
+    intervalKm: 6000
+    intervalMonths: 6
+    sources: [om-1990]
+  - key: steering-head-bearing
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1990]
+  - key: inspection
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [om-1990]
+notes:
+  de: Erste Durchsicht nach 1.000 km (Ventilspiel, Motoröl und Ölfilter, Vergaser, Bremsen, Kupplung, Schrauben, Räder, Lenkkopf). Danach alle 6.000 km oder 6 Monate Kraftstofffiltersieb, Luftfilter und Kurbelgehäuseentlüftung reinigen, Zündkerzen, Leerlauf, Kettengleitstück, Batterie, Bremsbeläge, Kupplung und Räder prüfen; alle 12.000 km oder 12 Monate Motoröl und Ölfilter, Zündkerzen, Ventilspiel, Vergasersynchronisation, Kühlsystem, Bremsen, Lenkkopf und Fahrwerk; Luftfilter alle 18.000 km erneuern. Bremsflüssigkeit alle 18.000 km, Kühlmittel alle 36.000 km, beides spätestens nach zwei Jahren. Kette alle 1.000 km prüfen und schmieren. Seilzugkupplung (Hebelspiel 10–20 mm), daher keine Kupplungsflüssigkeit. Quelle ist die italienische Betriebsanleitung von 1990; andere Baujahre fehlen noch.
+  en: First check after 1,000 km (valve clearance, engine oil and oil filter, carburettors, brakes, clutch, fasteners, wheels, steering head). Then every 6,000 km or 6 months clean the fuel strainer, air filter and crankcase breather, check spark plugs, idle speed, chain slider, battery, brake pads, clutch and wheels; every 12,000 km or 12 months engine oil and oil filter, spark plugs, valve clearance, carburettor synchronisation, cooling system, brakes, steering head and suspension; replace the air filter every 18,000 km. Brake fluid every 18,000 km, coolant every 36,000 km, both after two years at the latest. Check and lubricate the chain every 1,000 km. Cable-operated clutch (lever free play 10–20 mm), so no clutch fluid. The source is the Italian owner's manual of 1990; other model years are still missing.

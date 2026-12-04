@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: honda-xrv650-1988
+type: MOTORCYCLE
+make: Honda
+model: XRV 650 Africa Twin
+aliases: [XRV650, XRV 650, Africa Twin 650, RD03, Africa Twin RD03]
+years: { from: 1988, to: 1988 }
+market: EU
+sources:
+  - id: om-1988
+    kind: MANUFACTURER
+    title: Honda XRV650 Africa Twin (RD03) Fahrerhandbuch 1988, europäische Ausgabe Englisch/Französisch/Deutsch/Italienisch, Scan auf dem Internet Archive
+    url: https://archive.org/details/Rd03-owners-manual-eng-ger-fra-ita
+    locator: "Wartungsplan S. 104–105 (PDF S. 54); Motoröl und Ölfilter S. 111–114; Zündkerzen S. 119–120; Antriebskette S. 131; Bremsflüssigkeit S. 143; Kühlmittel S. 185"
+    retrieved: 2026-12-04
+tasks:
+  - key: engine-oil
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1988]
+    details:
+      - { label: oil, value: "API SE oder SF, Viskosität nach Außentemperatur", quantity: "2,4 l mit Filterwechsel", sources: [om-1988] }
+  - key: oil-filter
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1988]
+  - key: air-filter
+    intervalKm: 18000
+    intervalMonths: 18
+    sources: [om-1988]
+  - key: spark-plugs
+    intervalKm: 12000
+    intervalMonths: 12
+    sources: [om-1988]
+    details:
+      - { label: spark-plug, value: "NGK DPR8EA-9 oder ND X24EPR-U9", sources: [om-1988] }
+      - { label: electrode-gap, value: "0,8–0,9 mm", sources: [om-1988] }
+  - key: valve-clearance
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1988]
+  - key: carburettor-sync
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1988]
+  - key: coolant
+    intervalKm: 36000
+    intervalMonths: 24
+    sources: [om-1988]
+    details:
+      - { label: coolant, value: "Frostschutz auf Ethylenglykol-Basis für Aluminiummotoren, 1:1 mit Wasser", sources: [om-1988] }
+  - key: drive-chain-lube
+    intervalKm: 1000
+    sources: [om-1988]
+  - key: drive-chain-check
+    intervalKm: 1000
+    sources: [om-1988]
+    details:
+      - { label: chain-slack, value: "35–45 mm", sources: [om-1988] }
+  - key: brake-pads-check
+    intervalKm: 6000
+    intervalMonths: 6
+    sources: [om-1988]
+  - key: brake-fluid
+    intervalKm: 18000
+    intervalMonths: 24
+    sources: [om-1988]
+    details:
+      - { label: fluid, value: DOT 4, sources: [om-1988] }
+  - key: battery-check
+    intervalKm: 6000
+    intervalMonths: 6
+    sources: [om-1988]
+  - key: steering-head-bearing
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1988]
+  - key: inspection
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [om-1988]
+notes:
+  de: Erste Durchsicht nach 1.000 km (Ventilspiel, Motoröl und Ölfilter, Vergaser, Bremsen, Kupplung, Schrauben, Räder, Lenkkopf). Danach alle 6.000 km oder 6 Monate Kraftstofffiltersieb und Kurbelgehäuseentlüftung reinigen, Zündkerzen, Leerlauf, Kettengleitstück, Batterie, Bremsbeläge, Kupplung und Räder prüfen; alle 12.000 km oder 12 Monate Motoröl und Ölfilter, Zündkerzen, Ventilspiel, Vergasersynchronisation, Kühlsystem, Bremsen, Lenkkopf und Fahrwerk; Luftfilter alle 18.000 km. Bremsflüssigkeit alle 18.000 km, Kühlmittel alle 36.000 km, beides spätestens nach zwei Jahren. Kette alle 1.000 km prüfen und schmieren. Seilzugkupplung (Hebelspiel 10–20 mm), daher keine Kupplungsflüssigkeit. Quelle ist das Fahrerhandbuch 1988; das Baujahr 1989 fehlt noch.
+  en: First check after 1,000 km (valve clearance, engine oil and oil filter, carburettors, brakes, clutch, fasteners, wheels, steering head). Then every 6,000 km or 6 months clean the fuel strainer and crankcase breather, check spark plugs, idle speed, chain slider, battery, brake pads, clutch and wheels; every 12,000 km or 12 months engine oil and oil filter, spark plugs, valve clearance, carburettor synchronisation, cooling system, brakes, steering head and suspension; air filter every 18,000 km. Brake fluid every 18,000 km, coolant every 36,000 km, both after two years at the latest. Check and lubricate the chain every 1,000 km. Cable-operated clutch (lever free play 10–20 mm), so no clutch fluid. The source is the 1988 owner's manual; model year 1989 is still missing.
