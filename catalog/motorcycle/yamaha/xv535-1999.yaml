@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: yamaha-xv535-1999
+type: MOTORCYCLE
+make: Yamaha
+model: XV 535 Virago
+aliases: [XV535, XV 535, Virago 535, XV535 Virago, Virago XV535, 3BT]
+years: { from: 1999, to: 1999 }
+market: EU
+sources:
+  - id: om-1999
+    kind: MANUFACTURER
+    title: Yamaha XV535 Bedienungsanleitung (3BT-28199-G6), 1. Auflage April 1999, deutsche Ausgabe, auf manualslib.de
+    url: https://www.manualslib.de/manual/154397/Yamaha-Virago-Xv535.html?page=40
+    locator: "Wartungsintervalle und Schmierdienst S. 6-2 bis 6-4 (manualslib-Seiten 40–42) mit HINWEIS zu Bremsflüssigkeit und Bremsschläuchen; Technische Daten S. 8-1 (Motoröl, Füllmengen)"
+    retrieved: 2026-12-04
+tasks:
+  - key: engine-oil
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [om-1999]
+    details:
+      - { label: oil, value: "SAE 10W-30, 10W-40, 15W-40, 20W-40 oder 20W-50 je nach Außentemperatur; API SE, SF oder SG", quantity: "2,6 l ohne Filterwechsel, 2,8 l mit Filterwechsel", sources: [om-1999] }
+  - key: oil-filter
+    intervalKm: 12000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [om-1999]
+  - key: valve-clearance
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    plausibilityException: Laut Wartungstabelle alle 6.000 km, spätestens nach 6 Monaten; zweimal an der Tabelle geprüft.
+    sources: [om-1999]
+  - key: carburettor-sync
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    plausibilityException: Laut Wartungstabelle (Vergaser, Synchronisation) alle 6.000 km, spätestens nach 6 Monaten; zweimal an der Tabelle geprüft.
+    sources: [om-1999]
+  - key: final-drive-oil
+    intervalKm: 24000
+    intervalMonths: 24
+    firstDueKm: 1000
+    sources: [om-1999]
+  - key: brake-pads-check
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [om-1999]
+  - key: brake-fluid
+    intervalMonths: 24
+    sources: [om-1999]
+  - key: steering-head-bearing
+    intervalKm: 6000
+    intervalMonths: 6
+    plausibilityException: Laut Wartungstabelle Spiel alle 6.000 km, spätestens nach 6 Monaten prüfen (Fetten alle 24.000 km bzw. 24 Monate); zweimal an der Tabelle geprüft.
+    sources: [om-1999]
+  - key: battery-check
+    intervalKm: 6000
+    intervalMonths: 6
+    sources: [om-1999]
+  - key: inspection
+    intervalKm: 6000
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [om-1999]
+notes:
+  de: Erstinspektion nach 1.000 km, danach alle 6.000 km oder 6 Monate (Motoröl, Ventilspiel, Vergaser mit Leerlauf und Synchronisation, Zündkerzen prüfen und reinigen, Luftfilter reinigen, Bremsen, Kupplungszug, Räder, Reifen, Lager, Gabel, Federbeine, Schrauben, Batterie, Achsantriebsöl prüfen). Alle 12.000 km kommen Ölfiltereinsatz und Kraftstofffilter (prüfen, ggf. erneuern) dazu. Achsantriebsöl nach 1.000 km, dann alle 24.000 km oder 24 Monate wechseln; Lenkkopflager alle 24.000 km oder 24 Monate mit Lithiumfett schmieren. Bremsflüssigkeit und Dichtungen der Bremszylinder alle zwei Jahre, Bremsschläuche spätestens alle vier Jahre. Zündkerzen, Luft- und Kraftstofffilter haben keinen festen Wechsel, sie werden nach Zustand erneuert. Quelle ist die deutsche Bedienungsanleitung von 1999; andere Baujahre fehlen noch, ebenso Zündkerzentyp, Ventilspiel und Achsantriebsöl-Sorte.
+  en: First service after 1,000 km, then every 6,000 km or 6 months (engine oil, valve clearance, carburettors with idle and synchronisation, check and clean spark plugs, clean air filter, brakes, clutch cable, wheels, tyres, bearings, fork, shocks, fasteners, battery, check final drive oil). Every 12,000 km add the oil filter element and the fuel filter (check, replace if needed). Change the final drive oil after 1,000 km, then every 24,000 km or 24 months; grease the steering head bearing with lithium grease every 24,000 km or 24 months. Brake fluid and brake cylinder seals every two years, brake hoses every four years at the latest. Spark plugs, air and fuel filter have no fixed replacement interval; they are replaced according to their condition. The source is the German owner's manual of 1999; other model years are still missing, as are spark plug type, valve clearance and final drive oil grade.
