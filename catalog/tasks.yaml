@@ -128,6 +128,14 @@ tasks:
     plausible:
       MOTORCYCLE: { intervalKm: [5000, 60000], intervalMonths: [12, 72] }
 
+  drive-shaft-oil:
+    name: { de: Öl im Kardangehäuse wechseln, en: Change drive shaft housing oil }
+    description:
+      de: Öl in der Schwinge mit innenliegender Kardanwelle ablassen und neu einfüllen.
+      en: Drain and refill the oil in the swing arm that houses the drive shaft.
+    plausible:
+      MOTORCYCLE: { intervalKm: [10000, 80000], intervalMonths: [12, 72] }
+
   drive-shaft:
     name: { de: Kardanwelle ersetzen, en: Replace drive shaft }
     description:
@@ -263,6 +271,14 @@ tasks:
     plausible:
       MOTORCYCLE: { intervalKm: [2000, 20000], intervalMonths: [6, 36] }
       SCOOTER: { intervalKm: [2000, 20000], intervalMonths: [6, 36] }
+
+  ignition-timing:
+    name: { de: Zündzeitpunkt prüfen, en: Check ignition timing }
+    description:
+      de: Zündzeitpunkt mit Stroboskop oder statisch prüfen und bei Bedarf einstellen; für Zündanlagen ohne Unterbrecher.
+      en: Check the ignition timing with a strobe or statically and adjust it if necessary; for ignition systems without contact breaker.
+    plausible:
+      MOTORCYCLE: { intervalKm: [5000, 40000], intervalMonths: [12, 48] }
 
   oil-strainer:
     name: { de: Ölsieb reinigen, en: Clean oil strainer }
