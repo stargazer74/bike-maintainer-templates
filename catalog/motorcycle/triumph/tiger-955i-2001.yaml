@@ -1,0 +1,95 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: triumph-tiger-955i-2001
+type: MOTORCYCLE
+make: Triumph
+model: Tiger 955i
+aliases: [Tiger 955, Tiger955i, Tiger 955 i, Tiger 955i SE, T709EN]
+years: { from: 2001, to: 2006 }
+market: EU
+sources:
+  - id: check-sheet
+    kind: MANUFACTURER
+    title: "Triumph Scheduled Maintenance Check Sheet – Tiger 955cc (2001 model year onward), © Triumph Designs Ltd 2006, Wayback copy of triumph.co.uk"
+    url: https://web.archive.org/web/20120417100329/http://www.triumph.co.uk:80/media/enTiger955cc2001onwards.pdf
+    locator: "Single page: interval columns 800 km/1 month, then every 10 000 km/1 year up to 50 000 km/5 years; additional operation brake fluid every 2 years"
+    retrieved: 2026-12-05
+  - id: handbook
+    kind: MANUFACTURER
+    title: "Triumph Tiger Owner's Handbook (English/French, © 2004), Wayback copy of triumphtiger.ru"
+    url: https://web.archive.org/web/20250503042657/http://www.triumphtiger.ru/manuals/Triumph_Tiger_955i_User_manual.pdf
+    locator: "Scheduled Maintenance Chart p. 50–51; engine oil grade p. 55; drive chain free movement p. 62; brake fluid p. 64; Specifications p. 84 (oil capacity), p. 85 (coolant, spark plug, gap), p. 86 (tyre pressures)"
+    retrieved: 2026-12-05
+tasks:
+  - key: engine-oil
+    intervalKm: 10000
+    intervalMonths: 12
+    firstDueKm: 800
+    firstDueMonths: 1
+    sources: [check-sheet, handbook]
+    details:
+      - { label: oil, value: "SAE 10W-40 oder 15W-50, teil- oder vollsynthetisch, API SH (oder höher) und JASO MA", quantity: "4,0 l mit Filterwechsel", sources: [handbook] }
+  - key: oil-filter
+    intervalKm: 10000
+    intervalMonths: 12
+    firstDueKm: 800
+    firstDueMonths: 1
+    sources: [check-sheet, handbook]
+  - key: air-filter
+    intervalKm: 20000
+    intervalMonths: 24
+    sources: [check-sheet, handbook]
+  - key: spark-plugs
+    intervalKm: 20000
+    intervalMonths: 24
+    sources: [check-sheet, handbook]
+    details:
+      - { label: spark-plug, value: "NGK DPR8EA-9", sources: [handbook] }
+      - { label: electrode-gap, value: "0,8–0,9 mm", sources: [handbook] }
+  - key: valve-clearance
+    intervalKm: 20000
+    intervalMonths: 24
+    sources: [check-sheet, handbook]
+  - key: throttle-body-sync
+    intervalKm: 20000
+    intervalMonths: 24
+    sources: [check-sheet, handbook]
+  - key: fuel-filter
+    intervalKm: 40000
+    intervalMonths: 48
+    sources: [check-sheet, handbook]
+  - key: steering-head-bearing
+    intervalKm: 20000
+    intervalMonths: 24
+    sources: [check-sheet, handbook]
+  - key: fork-oil
+    intervalKm: 20000
+    intervalMonths: 24
+    sources: [check-sheet, handbook]
+  - key: drive-chain-lube
+    intervalKm: 300
+    sources: [handbook]
+  - key: drive-chain-check
+    intervalKm: 800
+    sources: [handbook]
+    details:
+      - { label: chain-slack, value: "35–40 mm senkrechtes Spiel", sources: [handbook] }
+  - key: brake-pads-check
+    intervalKm: 10000
+    intervalMonths: 12
+    firstDueKm: 800
+    firstDueMonths: 1
+    sources: [check-sheet, handbook]
+  - key: brake-fluid
+    intervalMonths: 24
+    sources: [check-sheet, handbook]
+    details:
+      - { label: fluid, value: DOT 4, sources: [handbook] }
+  - key: inspection
+    intervalKm: 10000
+    intervalMonths: 12
+    firstDueKm: 800
+    firstDueMonths: 1
+    sources: [check-sheet, handbook]
+notes:
+  de: "Erste Inspektion nach 800 km oder 1 Monat, danach alle 10.000 km oder jährlich: Motoröl und Ölfilter, Fehlerspeicher des Motorsteuergeräts auslesen, Leerlauf-CO prüfen, Gaszug und Kupplungszug, Kühlsystem, Bremsen, Kette samt Gleitschiene, Räder und Speichen, Reifen, Lenkung, Gabel, Beleuchtung, Schraubverbindungen. Zündkerzen werden bei 10.000, 30.000 und 50.000 km geprüft und bei 20.000 und 40.000 km gewechselt. Alle 20.000 km oder 2 Jahre kommen Ventilspiel, Luftfilter, Drosselklappensynchronisation, Lenkkopflager prüfen und schmieren sowie Gabelöl dazu; bei 40.000 km oder 4 Jahren Kraftstofffilter, Kraftstoff- und Entlüftungsschläuche erneuern und die Hinterradfederung schmieren. Bremsflüssigkeit alle 2 Jahre ab Auslieferung. Kette alle 300 km schmieren und alle 800 km auf Verschleiß prüfen. Ventilspielwerte nennt nur das Werkstatthandbuch, das nicht als Quelle vorliegt. Kühlmittel laut Handbuch 50/50, 2,8 l, ohne Wechselintervall im Wartungsplan; Reifendruck kalt 2,5 bar vorn, 2,9 bar hinten. Der Wartungsplan gilt laut Triumph ab Modelljahr 2001; die Füllmengen und Einstellwerte stammen aus dem Handbuch von 2004 und sind für 2001–2003 nicht gesondert belegt. Das Baujahr 2006 als Ende folgt aus der Modellbezeichnung (Tiger 955cc); die Tiger 1050 ist nicht erfasst."
+  en: "First service after 800 km or 1 month, then every 10,000 km or yearly: engine oil and oil filter, read the engine ECM for stored fault codes, check idle CO, throttle and clutch cables, cooling system, brakes, chain and rubbing strip, wheels and spokes, tyres, steering, forks, lights, fasteners. Spark plugs are checked at 10,000, 30,000 and 50,000 km and replaced at 20,000 and 40,000 km. Every 20,000 km or 2 years add valve clearances, air filter, throttle body balance, check and lubricate the headstock bearing and fork oil; at 40,000 km or 4 years replace the fuel filter and fuel/evaporative hoses and lubricate the rear suspension. Brake fluid every 2 years from delivery. Lubricate the chain every 300 km and check it for wear every 800 km. Valve clearance values are only in the workshop manual, which is not available as a source. Coolant per handbook 50/50, 2.8 l, no change interval in the schedule; cold tyre pressures 2.5 bar front, 2.9 bar rear. Triumph states the schedule from the 2001 model year; quantities and settings come from the 2004 handbook and are not separately confirmed for 2001–2003. 2006 as the last year follows from the model designation (Tiger 955cc); the Tiger 1050 is not covered."
