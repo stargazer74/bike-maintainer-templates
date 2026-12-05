@@ -1,0 +1,104 @@
+# yaml-language-server: $schema=../../../schema/template.schema.json
+id: bmw-r80-1984
+type: MOTORCYCLE
+make: BMW
+model: R 80 (Monolever)
+aliases: [R80, R 80, R80 Monolever]
+years: { from: 1984, to: 1992 }
+market: EU
+sources:
+  - id: manual
+    kind: MANUFACTURER
+    title: BMW Motorrad Kundendienst, Reparaturanleitung R 65 – R 100 RT Monolever (Scan, Kopie im Internet Archive)
+    url: https://web.archive.org/web/20240608063424/http://www.engelmann-site.de/media/files/BMW-Monolever-WHB-1-.pdf
+    locator: "S. 2.1–2.2 BMW-Wartungs- und Inspektionsplan (PDF S. 15–17); S. 3.1 Betriebsmittel (PDF S. 47); S. 3.2 Service-Daten (PDF S. 48); S. 12.4 Freigabeliste Gabelöl (PDF S. 242); S. 12.9 Teleskopgabel (PDF S. 247); S. 12.13 Ventilspiel und Ölfüllmenge (PDF S. 251)"
+    retrieved: 2026-12-05
+tasks:
+  - key: engine-oil
+    intervalKm: 7500
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Marken-HD-Öl API SE/CC oder SF/CC, Viskosität nach Außentemperatur", quantity: "2,50 l mit Filterwechsel (2,25 l ohne)", sources: [manual] }
+  - key: oil-filter
+    intervalKm: 7500
+    intervalMonths: 6
+    firstDueKm: 1000
+    sources: [manual]
+  - key: gear-oil
+    intervalKm: 15000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Hypoid-Getriebeöl API GL 5, SAE 90 (unter 5 °C SAE 80, wahlweise SAE 80W-90)", quantity: "0,8 l", sources: [manual] }
+  - key: final-drive-oil
+    intervalKm: 15000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Hypoid-Getriebeöl API GL 5, SAE 90 (unter 5 °C SAE 80, wahlweise SAE 80W-90)", quantity: "0,35 l", sources: [manual] }
+  - key: drive-shaft-oil
+    intervalKm: 15000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Hypoid-Getriebeöl wie Hinterradantrieb", quantity: "0,15 l", sources: [manual] }
+  - key: fork-oil
+    intervalKm: 15000
+    intervalMonths: 12
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: oil, value: "Gabelöl nach BMW-Freigabeliste, z. B. Shell 4001 oder Castrol Fork Oil Extra Light", quantity: "0,30 l je Holm", sources: [manual] }
+  - key: valve-clearance
+    intervalKm: 7500
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: clearance-intake, value: "0,10 mm (kalter Motor) – bis 1.000 km 0,15 mm", sources: [manual] }
+      - { label: clearance-exhaust, value: "0,20 mm (kalter Motor) – bis 1.000 km 0,25 mm", sources: [manual] }
+  - key: spark-plugs
+    intervalKm: 15000
+    sources: [manual]
+    details:
+      - { label: spark-plug, value: "Bosch W 7 DC, Champion N-9 YC oder Beru 14-7 DU", sources: [manual] }
+      - { label: electrode-gap, value: "0,6 +0,1 mm (Verschleißgrenze 0,9 mm)", sources: [manual] }
+  - key: air-filter
+    intervalKm: 15000
+    sources: [manual]
+  - key: carburettor-sync
+    intervalKm: 7500
+    firstDueKm: 1000
+    sources: [manual]
+  - key: ignition-timing
+    intervalKm: 15000
+    firstDueKm: 1000
+    sources: [manual]
+    details:
+      - { label: ignition-timing, value: "statisch 6° v. OT, dynamisch ab 3.000/min 32° v. OT", sources: [manual] }
+  - key: brake-fluid
+    intervalMonths: 12
+    sources: [manual]
+    details:
+      - { label: fluid, value: DOT 4, sources: [manual] }
+  - key: brake-pads-check
+    intervalKm: 15000
+    sources: [manual]
+  - key: steering-head-bearing
+    intervalKm: 15000
+    sources: [manual]
+  - key: battery-check
+    intervalKm: 15000
+    intervalMonths: 3
+    sources: [manual]
+  - key: inspection
+    intervalKm: 7500
+    firstDueKm: 1000
+    sources: [manual]
+notes:
+  de: Wartungsplan von BMW – Inspektion I bei 1.000 km, Inspektion II bei 7.500 km und danach alle 15.000 km, Pflegedienst (III) bei 15.000 km und danach alle 15.000 km – zusammen also eine Wartung alle 7.500 km. Bei jeder Wartung Motoröl und Ölfilter, Ventilspiel, Vergasersynchronisation und Schwimmerkammern; beim Pflegedienst zusätzlich Zündkerzen, Luftfilter, Zündzeitpunkt, Getriebe-, Hinterradantriebs-, Schwingen- und Gabelöl, Bremsen, Radlager, Lenkkopf- und Schwingenlager, Batterie. Motoröl mindestens alle 6 Monate (bei Kurzstrecke oder unter 0 °C alle 3 Monate, spätestens alle 3.000 km), Getriebe-, Antriebs- und Gabelöl mindestens jährlich, Bremsflüssigkeit spätestens jährlich, Batteriesäure mindestens alle 3 Monate. Bei viel Staub Luftfilter alle 7.500 km. Kontaktlose Transistorzündung, Seilzugkupplung. Baujahre 1984–1992 laut BMW Group Classic; die Reparaturanleitung selbst nennt keine Baujahre.
+  en: BMW schedule – inspection I at 1,000 km, inspection II at 7,500 km and every 15,000 km after that, maintenance service (III) at 15,000 km and every 15,000 km after that – together a service every 7,500 km. Every service includes engine oil and oil filter, valve clearance, carburettor synchronisation and float chambers; the maintenance service adds spark plugs, air filter, ignition timing, gearbox, final drive, swing arm and fork oil, brakes, wheel bearings, steering head and swing arm bearings, battery. Engine oil at least every 6 months (short trips or below 0 °C every 3 months, at the latest every 3,000 km), gearbox, drive and fork oil at least once a year, brake fluid at the latest every year, battery acid at least every 3 months. In dusty conditions air filter every 7,500 km. Contactless transistor ignition, cable clutch. Model years 1984–1992 according to BMW Group Classic; the repair manual itself gives no model years.
